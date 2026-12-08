@@ -1,0 +1,37 @@
+[
+  {
+    "id": "s1_hook",
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_owl3_env_to_plugins\\voice_calm_rtl\\s1_hook.wav",
+    "duration": 9.148662,
+    "start_time": 0.0,
+    "end_time": 9.148662
+  },
+  {
+    "id": "s2_problem",
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_owl3_env_to_plugins\\voice_calm_rtl\\s2_problem.wav",
+    "duration": 9.334422,
+    "start_time": 9.998662,
+    "end_time": 19.333084
+  },
+  {
+    "id": "s3_plugins",
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_owl3_env_to_plugins\\voice_calm_rtl\\s3_plugins.wav",
+    "duration": 4.458231,
+    "start_time": 20.183084,
+    "end_time": 24.641315
+  },
+  {
+    "id": "s4_action",
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_owl3_env_to_plugins\\voice_calm_rtl\\s4_action.wav",
+    "duration": 5.712109,
+    "start_time": 25.491315,
+    "end_time": 31.203424
+  },
+  {
+    "id": "s5_cta",
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_owl3_env_to_plugins\\voice_calm_rtl\\s5_cta.wav",
+    "duration": 5.34059,
+    "start_time": 32.053424,
+    "end_time": 37.394014
+  }
+]

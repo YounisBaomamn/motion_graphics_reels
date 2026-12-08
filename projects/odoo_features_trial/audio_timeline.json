@@ -1,0 +1,49 @@
+{
+  "timeline": [
+    {
+      "index": 0,
+      "source": "D:\\motion_graphics_reels\\projects\\odoo_features_trial\\audio\\p_1.wav",
+      "start_s": 0.0,
+      "end_s": 5.248,
+      "duration_s": 5.248
+    },
+    {
+      "index": 1,
+      "source": "D:\\motion_graphics_reels\\projects\\odoo_features_trial\\audio\\p_2.wav",
+      "start_s": 5.898,
+      "end_s": 10.588,
+      "duration_s": 4.69
+    },
+    {
+      "index": 2,
+      "source": "D:\\motion_graphics_reels\\projects\\odoo_features_trial\\audio\\p_3.wav",
+      "start_s": 11.238,
+      "end_s": 16.718,
+      "duration_s": 5.48
+    },
+    {
+      "index": 3,
+      "source": "D:\\motion_graphics_reels\\projects\\odoo_features_trial\\audio\\p_4.wav",
+      "start_s": 17.368,
+      "end_s": 23.08,
+      "duration_s": 5.712
+    },
+    {
+      "index": 4,
+      "source": "D:\\motion_graphics_reels\\projects\\odoo_features_trial\\audio\\p_5.wav",
+      "start_s": 23.73,
+      "end_s": 27.167,
+      "duration_s": 3.437
+    },
+    {
+      "index": 5,
+      "source": "D:\\motion_graphics_reels\\projects\\odoo_features_trial\\audio\\p_6.wav",
+      "start_s": 27.817,
+      "end_s": 32.275,
+      "duration_s": 4.458
+    }
+  ],
+  "total_duration_s": 32.274943,
+  "master_wav": "D:\\motion_graphics_reels\\projects\\odoo_features_trial\\audio\\odoo_trial_master.wav",
+  "voice_wav": "D:\\motion_graphics_reels\\projects\\odoo_features_trial\\audio\\odoo_trial_master_voice_processed.wav"
+}

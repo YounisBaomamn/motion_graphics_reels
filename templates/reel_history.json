@@ -1,0 +1,148 @@
+{
+  "reels": [
+    {
+      "name": "qa_test_1",
+      "identity": "younis_editorial",
+      "opening_hook": "hud_tech_scanner",
+      "scenes": [
+        "hud_tech_scanner",
+        "phone_mockup_interactive",
+        "editorial_papercut_collage",
+        "doc_pipeline_drop",
+        "bookmark_follow_cta"
+      ],
+      "cta": "bookmark_follow_cta",
+      "transitions": [
+        "arch_wipe",
+        "slide_push",
+        "radial_wipe",
+        "slide_push"
+      ],
+      "overlays": [
+        "y2k_elements",
+        "arrow_elements",
+        "cta_button_anim"
+      ]
+    },
+    {
+      "name": "qa_test_1",
+      "identity": "odoo_enterprise",
+      "opening_hook": "editorial_papercut_collage",
+      "scenes": [
+        "editorial_papercut_collage",
+        "kinetic_big_number",
+        "split_comparison",
+        "checklist_badge_card",
+        "comment_keyword_cta"
+      ],
+      "cta": "comment_keyword_cta",
+      "transitions": [
+        "slide_push",
+        "arch_wipe",
+        "radial_wipe",
+        "arch_wipe"
+      ],
+      "overlays": [
+        "viewfinder_hud",
+        "arrow_elements",
+        "cta_button_anim"
+      ]
+    },
+    {
+      "name": "qa_test_1",
+      "identity": "younis_editorial",
+      "opening_hook": "chat_pain_stack",
+      "scenes": [
+        "chat_pain_stack",
+        "isometric_workspace",
+        "phone_mockup_interactive",
+        "notification_toast_over_phone",
+        "podium_spotlight_card"
+      ],
+      "cta": "podium_spotlight_card",
+      "transitions": [
+        "slide_push",
+        "arch_wipe",
+        "slide_push",
+        "slide_push"
+      ],
+      "overlays": [
+        "cta_button_anim",
+        "sparkle_burst",
+        "viewfinder_hud"
+      ]
+    },
+    {
+      "name": "qa_test_1",
+      "identity": "odoo_enterprise",
+      "opening_hook": "hud_tech_scanner",
+      "scenes": [
+        "hud_tech_scanner",
+        "kinetic_big_number",
+        "podium_spotlight_card",
+        "editorial_papercut_collage",
+        "bookmark_follow_cta"
+      ],
+      "cta": "bookmark_follow_cta",
+      "transitions": [
+        "arch_wipe",
+        "arch_wipe",
+        "arch_wipe",
+        "slide_push"
+      ],
+      "overlays": [
+        "viewfinder_hud",
+        "arrow_elements",
+        "cta_button_anim"
+      ]
+    },
+    {
+      "name": "qa_test_1",
+      "identity": "satr_teal_gold",
+      "opening_hook": "chat_typing_hook",
+      "scenes": [
+        "chat_typing_hook",
+        "doc_pipeline_drop",
+        "plugin_selector_card",
+        "editorial_papercut_collage",
+        "comment_keyword_cta"
+      ],
+      "cta": "comment_keyword_cta",
+      "transitions": [
+        "slide_push",
+        "radial_wipe",
+        "arch_wipe",
+        "slide_push"
+      ],
+      "overlays": [
+        "cta_button_anim",
+        "sparkle_burst",
+        "viewfinder_hud"
+      ]
+    },
+    {
+      "name": "qa_test_1",
+      "identity": "espresso_luxury",
+      "opening_hook": "hud_tech_scanner",
+      "scenes": [
+        "hud_tech_scanner",
+        "checklist_badge_card",
+        "split_comparison",
+        "isometric_workspace",
+        "podium_spotlight_card"
+      ],
+      "cta": "podium_spotlight_card",
+      "transitions": [
+        "arch_wipe",
+        "slide_push",
+        "arch_wipe",
+        "arch_wipe"
+      ],
+      "overlays": [
+        "viewfinder_hud",
+        "arrow_elements",
+        "sparkle_burst"
+      ]
+    }
+  ]
+}

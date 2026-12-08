@@ -1,0 +1,4 @@
+file 'D:/motion_graphics_reels/projects/odoo19_fine_grained_reactivity/audio_processed/clean_scene_1.wav'
+file 'D:/motion_graphics_reels/projects/odoo19_fine_grained_reactivity/audio_processed/clean_scene_2.wav'
+file 'D:/motion_graphics_reels/projects/odoo19_fine_grained_reactivity/audio_processed/clean_scene_3.wav'
+file 'D:/motion_graphics_reels/projects/odoo19_fine_grained_reactivity/audio_processed/clean_scene_4.wav'

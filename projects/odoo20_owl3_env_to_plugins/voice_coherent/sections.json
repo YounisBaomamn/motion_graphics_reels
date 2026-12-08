@@ -1,0 +1,32 @@
+[
+  {
+    "id": "s1_hook",
+    "start": 0.0,
+    "end": 9.892,
+    "duration": 9.892
+  },
+  {
+    "id": "s2_problem",
+    "start": 10.642,
+    "end": 20.115,
+    "duration": 9.474
+  },
+  {
+    "id": "s3_plugins",
+    "start": 20.865,
+    "end": 26.485,
+    "duration": 5.619
+  },
+  {
+    "id": "s4_action",
+    "start": 27.235,
+    "end": 32.668,
+    "duration": 5.433
+  },
+  {
+    "id": "s5_cta",
+    "start": 33.418,
+    "end": 40.616,
+    "duration": 7.198
+  }
+]

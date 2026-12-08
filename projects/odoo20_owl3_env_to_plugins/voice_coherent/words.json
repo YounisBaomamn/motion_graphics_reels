@@ -1,0 +1,392 @@
+[
+  {
+    "word": "في",
+    "start": 0.0,
+    "end": 0.267,
+    "section": "s1_hook"
+  },
+  {
+    "word": "Odoo 20",
+    "start": 0.348,
+    "end": 1.37,
+    "section": "s1_hook"
+  },
+  {
+    "word": "وإطار",
+    "start": 1.428,
+    "end": 1.834,
+    "section": "s1_hook"
+  },
+  {
+    "word": "OWL 3",
+    "start": 1.916,
+    "end": 3.413,
+    "section": "s1_hook"
+  },
+  {
+    "word": "حَذَفَت",
+    "start": 3.471,
+    "end": 3.913,
+    "section": "s1_hook"
+  },
+  {
+    "word": "Odoo",
+    "start": 3.994,
+    "end": 4.389,
+    "section": "s1_hook"
+  },
+  {
+    "word": "رَسميّاً",
+    "start": 4.505,
+    "end": 5.108,
+    "section": "s1_hook"
+  },
+  {
+    "word": "أهم",
+    "start": 5.236,
+    "end": 5.561,
+    "section": "s1_hook"
+  },
+  {
+    "word": "ميزة",
+    "start": 5.619,
+    "end": 6.037,
+    "section": "s1_hook"
+  },
+  {
+    "word": "كان",
+    "start": 6.095,
+    "end": 6.269,
+    "section": "s1_hook"
+  },
+  {
+    "word": "يَعتَمِد",
+    "start": 6.351,
+    "end": 6.792,
+    "section": "s1_hook"
+  },
+  {
+    "word": "عليها",
+    "start": 6.85,
+    "end": 7.163,
+    "section": "s1_hook"
+  },
+  {
+    "word": "المُطوِّرون",
+    "start": 7.187,
+    "end": 8.046,
+    "section": "s1_hook"
+  },
+  {
+    "word": "وهي",
+    "start": 8.069,
+    "end": 8.382,
+    "section": "s1_hook"
+  },
+  {
+    "word": "this.env",
+    "start": 8.475,
+    "end": 9.892,
+    "section": "s1_hook"
+  },
+  {
+    "word": "سابِقاً",
+    "start": 10.642,
+    "end": 11.385,
+    "section": "s2_problem"
+  },
+  {
+    "word": "كُنا",
+    "start": 11.431,
+    "end": 11.745,
+    "section": "s2_problem"
+  },
+  {
+    "word": "نُشارِك",
+    "start": 11.803,
+    "end": 12.198,
+    "section": "s2_problem"
+  },
+  {
+    "word": "البيانات",
+    "start": 12.256,
+    "end": 12.778,
+    "section": "s2_problem"
+  },
+  {
+    "word": "عبر",
+    "start": 12.848,
+    "end": 13.173,
+    "section": "s2_problem"
+  },
+  {
+    "word": "useSubEnv",
+    "start": 13.347,
+    "end": 14.38,
+    "section": "s2_problem"
+  },
+  {
+    "word": "ونَقرأها",
+    "start": 14.531,
+    "end": 15.205,
+    "section": "s2_problem"
+  },
+  {
+    "word": "من",
+    "start": 15.274,
+    "end": 15.46,
+    "section": "s2_problem"
+  },
+  {
+    "word": "this.env",
+    "start": 15.53,
+    "end": 16.702,
+    "section": "s2_problem"
+  },
+  {
+    "word": "وهذا",
+    "start": 16.772,
+    "end": 17.12,
+    "section": "s2_problem"
+  },
+  {
+    "word": "كان",
+    "start": 17.178,
+    "end": 17.341,
+    "section": "s2_problem"
+  },
+  {
+    "word": "يُسبِّب",
+    "start": 17.376,
+    "end": 17.898,
+    "section": "s2_problem"
+  },
+  {
+    "word": "فَوضى",
+    "start": 17.956,
+    "end": 18.258,
+    "section": "s2_problem"
+  },
+  {
+    "word": "وتَداخُل",
+    "start": 18.316,
+    "end": 18.85,
+    "section": "s2_problem"
+  },
+  {
+    "word": "في",
+    "start": 18.897,
+    "end": 18.966,
+    "section": "s2_problem"
+  },
+  {
+    "word": "الـ",
+    "start": 18.99,
+    "end": 19.059,
+    "section": "s2_problem"
+  },
+  {
+    "word": "State",
+    "start": 19.141,
+    "end": 19.489,
+    "section": "s2_problem"
+  },
+  {
+    "word": "العامّة",
+    "start": 19.512,
+    "end": 20.116,
+    "section": "s2_problem"
+  },
+  {
+    "word": "الآن",
+    "start": 20.865,
+    "end": 21.492,
+    "section": "s3_plugins"
+  },
+  {
+    "word": "التَّحوُّل",
+    "start": 21.538,
+    "end": 22.247,
+    "section": "s3_plugins"
+  },
+  {
+    "word": "صار",
+    "start": 22.363,
+    "end": 22.56,
+    "section": "s3_plugins"
+  },
+  {
+    "word": "كامِل",
+    "start": 22.63,
+    "end": 23.036,
+    "section": "s3_plugins"
+  },
+  {
+    "word": "إلى",
+    "start": 23.164,
+    "end": 23.454,
+    "section": "s3_plugins"
+  },
+  {
+    "word": "نظام",
+    "start": 23.663,
+    "end": 24.081,
+    "section": "s3_plugins"
+  },
+  {
+    "word": "الـ",
+    "start": 24.139,
+    "end": 24.302,
+    "section": "s3_plugins"
+  },
+  {
+    "word": "Plugins",
+    "start": 24.325,
+    "end": 24.952,
+    "section": "s3_plugins"
+  },
+  {
+    "word": "الصَّريح",
+    "start": 25.103,
+    "end": 25.683,
+    "section": "s3_plugins"
+  },
+  {
+    "word": "والمَحكوم",
+    "start": 25.753,
+    "end": 26.484,
+    "section": "s3_plugins"
+  },
+  {
+    "word": "بِضَغطة",
+    "start": 27.235,
+    "end": 27.688,
+    "section": "s4_action"
+  },
+  {
+    "word": "واحدة",
+    "start": 27.734,
+    "end": 28.094,
+    "section": "s4_action"
+  },
+  {
+    "word": "تَستَدعي",
+    "start": 28.175,
+    "end": 28.663,
+    "section": "s4_action"
+  },
+  {
+    "word": "usePlugin",
+    "start": 28.686,
+    "end": 29.336,
+    "section": "s4_action"
+  },
+  {
+    "word": "ويصير",
+    "start": 29.383,
+    "end": 29.72,
+    "section": "s4_action"
+  },
+  {
+    "word": "كودَك",
+    "start": 29.789,
+    "end": 30.149,
+    "section": "s4_action"
+  },
+  {
+    "word": "مُنظَّم",
+    "start": 30.265,
+    "end": 30.869,
+    "section": "s4_action"
+  },
+  {
+    "word": "Type-Safe",
+    "start": 30.915,
+    "end": 31.531,
+    "section": "s4_action"
+  },
+  {
+    "word": "ومَحمي",
+    "start": 31.566,
+    "end": 32.007,
+    "section": "s4_action"
+  },
+  {
+    "word": "تماماً",
+    "start": 32.088,
+    "end": 32.668,
+    "section": "s4_action"
+  },
+  {
+    "word": "احفَظ",
+    "start": 33.418,
+    "end": 33.836,
+    "section": "s5_cta"
+  },
+  {
+    "word": "هذا",
+    "start": 33.906,
+    "end": 34.126,
+    "section": "s5_cta"
+  },
+  {
+    "word": "المَرجِع",
+    "start": 34.149,
+    "end": 34.625,
+    "section": "s5_cta"
+  },
+  {
+    "word": "لِتطوير",
+    "start": 34.683,
+    "end": 35.229,
+    "section": "s5_cta"
+  },
+  {
+    "word": "موديولاتك",
+    "start": 35.287,
+    "end": 36.019,
+    "section": "s5_cta"
+  },
+  {
+    "word": "القادِمة",
+    "start": 36.088,
+    "end": 36.762,
+    "section": "s5_cta"
+  },
+  {
+    "word": "وتابِع",
+    "start": 37.273,
+    "end": 37.818,
+    "section": "s5_cta"
+  },
+  {
+    "word": "الحساب",
+    "start": 37.876,
+    "end": 38.399,
+    "section": "s5_cta"
+  },
+  {
+    "word": "لِلمزيد",
+    "start": 38.48,
+    "end": 39.026,
+    "section": "s5_cta"
+  },
+  {
+    "word": "من",
+    "start": 39.084,
+    "end": 39.177,
+    "section": "s5_cta"
+  },
+  {
+    "word": "شُروحات",
+    "start": 39.246,
+    "end": 39.908,
+    "section": "s5_cta"
+  },
+  {
+    "word": "Odoo",
+    "start": 39.954,
+    "end": 40.616,
+    "section": "s5_cta"
+  }
+]

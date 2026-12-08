@@ -1,0 +1,40 @@
+{
+  "name": "tech_minimalist",
+  "display_name": "Tech Minimalist Emerald",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "colors": {
+    "background": [10, 10, 10],
+    "surface": [24, 24, 27],
+    "border": [39, 39, 42],
+    "text_primary": [255, 255, 255],
+    "text_muted": [161, 161, 170],
+    "accent_primary": [16, 185, 129],
+    "accent_glow": [52, 211, 153],
+    "accent_secondary": [59, 130, 246]
+  },
+  "fonts": {
+    "title": "D:/motion_graphics_reels/assets/fonts/IBMPlexSansArabic-Bold.ttf",
+    "body": "D:/motion_graphics_reels/assets/fonts/Cairo.ttf",
+    "fallback": "D:/motion_graphics_reels/assets/fonts/Tajawal-Bold.ttf"
+  },
+  "typography": {
+    "font_size_title": 56,
+    "font_size_body": 72,
+    "highlight_scale": 1.18,
+    "highlight_color": [16, 185, 129],
+    "text_shadow": true
+  },
+  "motion": {
+    "zoom_per_scene": 0.05,
+    "waveform_bars": 36,
+    "waveform_color": [16, 185, 129],
+    "progress_bar_color": [16, 185, 129],
+    "transition": "fade_slide"
+  },
+  "sfx": {
+    "whoosh_on_scene": true,
+    "pop_on_keyword": true,
+    "ambient_volume": -28
+  }
+}

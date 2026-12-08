@@ -1,0 +1,824 @@
+[
+  {
+    "word": "لو",
+    "start": 0.0,
+    "end": 0.2,
+    "probability": 0.17
+  },
+  {
+    "word": "فتحت",
+    "start": 0.2,
+    "end": 0.56,
+    "probability": 0.64
+  },
+  {
+    "word": "لوحة",
+    "start": 0.56,
+    "end": 0.96,
+    "probability": 0.63
+  },
+  {
+    "word": "تحكم",
+    "start": 0.96,
+    "end": 1.4,
+    "probability": 0.84
+  },
+  {
+    "word": "فيها",
+    "start": 1.4,
+    "end": 1.82,
+    "probability": 0.99
+  },
+  {
+    "word": "خمسون",
+    "start": 1.82,
+    "end": 2.52,
+    "probability": 0.85
+  },
+  {
+    "word": "ألف",
+    "start": 2.52,
+    "end": 2.98,
+    "probability": 0.56
+  },
+  {
+    "word": "حركة",
+    "start": 2.98,
+    "end": 3.48,
+    "probability": 0.92
+  },
+  {
+    "word": "فيودو",
+    "start": 3.48,
+    "end": 3.98,
+    "probability": 0.65
+  },
+  {
+    "word": "18",
+    "start": 3.98,
+    "end": 4.48,
+    "probability": 0.56
+  },
+  {
+    "word": "والاجات",
+    "start": 4.48,
+    "end": 5.46,
+    "probability": 0.45
+  },
+  {
+    "word": "الشاشة",
+    "start": 5.46,
+    "end": 5.92,
+    "probability": 0.96
+  },
+  {
+    "word": "بتشنوج",
+    "start": 5.92,
+    "end": 6.68,
+    "probability": 0.54
+  },
+  {
+    "word": "والفPS",
+    "start": 6.68,
+    "end": 7.42,
+    "probability": 0.7
+  },
+  {
+    "word": "نزل",
+    "start": 7.42,
+    "end": 7.9,
+    "probability": 0.86
+  },
+  {
+    "word": "الصفر",
+    "start": 7.9,
+    "end": 8.44,
+    "probability": 0.9
+  },
+  {
+    "word": "فيودو",
+    "start": 8.44,
+    "end": 9.24,
+    "probability": 0.93
+  },
+  {
+    "word": "18",
+    "start": 9.24,
+    "end": 9.7,
+    "probability": 0.54
+  },
+  {
+    "word": "كل",
+    "start": 10.04,
+    "end": 10.54,
+    "probability": 0.87
+  },
+  {
+    "word": "لدتنسة",
+    "start": 10.54,
+    "end": 11.44,
+    "probability": 0.58
+  },
+  {
+    "word": "والسرر",
+    "start": 11.44,
+    "end": 12.14,
+    "probability": 0.61
+  },
+  {
+    "word": "مش",
+    "start": 12.14,
+    "end": 12.26,
+    "probability": 0.71
+  },
+  {
+    "word": "في",
+    "start": 12.26,
+    "end": 12.44,
+    "probability": 0.94
+  },
+  {
+    "word": "السارفر",
+    "start": 12.44,
+    "end": 13.0,
+    "probability": 0.6
+  },
+  {
+    "word": "السرر",
+    "start": 13.0,
+    "end": 13.92,
+    "probability": 0.52
+  },
+  {
+    "word": "في",
+    "start": 13.92,
+    "end": 14.0,
+    "probability": 0.99
+  },
+  {
+    "word": "كثبا",
+    "start": 14.0,
+    "end": 14.52,
+    "probability": 0.71
+  },
+  {
+    "word": "اسمها",
+    "start": 14.52,
+    "end": 15.04,
+    "probability": 0.97
+  },
+  {
+    "word": "Virtual",
+    "start": 15.04,
+    "end": 15.56,
+    "probability": 0.08
+  },
+  {
+    "word": "DOM",
+    "start": 15.56,
+    "end": 16.04,
+    "probability": 0.35
+  },
+  {
+    "word": "في",
+    "start": 16.04,
+    "end": 16.58,
+    "probability": 0.97
+  },
+  {
+    "word": "OWL",
+    "start": 16.58,
+    "end": 17.54,
+    "probability": 0.54
+  },
+  {
+    "word": "اثنان",
+    "start": 17.54,
+    "end": 18.04,
+    "probability": 0.78
+  },
+  {
+    "word": "القديم",
+    "start": 18.04,
+    "end": 18.74,
+    "probability": 0.93
+  },
+  {
+    "word": "اي",
+    "start": 18.74,
+    "end": 19.18,
+    "probability": 0.61
+  },
+  {
+    "word": "تحديث",
+    "start": 19.18,
+    "end": 19.66,
+    "probability": 0.84
+  },
+  {
+    "word": "في",
+    "start": 19.66,
+    "end": 19.78,
+    "probability": 0.94
+  },
+  {
+    "word": "الستيت",
+    "start": 19.78,
+    "end": 20.18,
+    "probability": 0.39
+  },
+  {
+    "word": "كان",
+    "start": 20.18,
+    "end": 20.56,
+    "probability": 0.99
+  },
+  {
+    "word": "بخل",
+    "start": 20.56,
+    "end": 20.94,
+    "probability": 0.85
+  },
+  {
+    "word": "المكوني",
+    "start": 20.94,
+    "end": 21.62,
+    "probability": 0.6
+  },
+  {
+    "word": "لفعل",
+    "start": 21.62,
+    "end": 22.0,
+    "probability": 0.61
+  },
+  {
+    "word": "شجرة",
+    "start": 22.0,
+    "end": 22.46,
+    "probability": 0.91
+  },
+  {
+    "word": "DOM",
+    "start": 22.46,
+    "end": 23.08,
+    "probability": 0.41
+  },
+  {
+    "word": "كاملة",
+    "start": 23.08,
+    "end": 23.82,
+    "probability": 0.85
+  },
+  {
+    "word": "يقارن",
+    "start": 23.82,
+    "end": 24.76,
+    "probability": 0.94
+  },
+  {
+    "word": "ويحدث",
+    "start": 24.76,
+    "end": 25.6,
+    "probability": 0.84
+  },
+  {
+    "word": "فيودو",
+    "start": 25.6,
+    "end": 26.5,
+    "probability": 0.93
+  },
+  {
+    "word": "18",
+    "start": 26.5,
+    "end": 27.0,
+    "probability": 0.45
+  },
+  {
+    "word": "مع",
+    "start": 27.0,
+    "end": 27.44,
+    "probability": 0.99
+  },
+  {
+    "word": "OWL",
+    "start": 27.44,
+    "end": 28.36,
+    "probability": 0.95
+  },
+  {
+    "word": "3",
+    "start": 28.36,
+    "end": 28.86,
+    "probability": 0.59
+  },
+  {
+    "word": "ويدو",
+    "start": 28.86,
+    "end": 29.64,
+    "probability": 0.15
+  },
+  {
+    "word": "عتمدت",
+    "start": 29.64,
+    "end": 30.24,
+    "probability": 0.49
+  },
+  {
+    "word": "فينجرين",
+    "start": 30.24,
+    "end": 30.88,
+    "probability": 0.54
+  },
+  {
+    "word": "ريكتبتي",
+    "start": 30.88,
+    "end": 31.68,
+    "probability": 0.5
+  },
+  {
+    "word": "بسيجنوز",
+    "start": 31.68,
+    "end": 32.5,
+    "probability": 0.62
+  },
+  {
+    "word": "التعديل",
+    "start": 32.5,
+    "end": 33.46,
+    "probability": 0.78
+  },
+  {
+    "word": "مبجاش",
+    "start": 33.46,
+    "end": 34.0,
+    "probability": 0.6
+  },
+  {
+    "word": "عيد",
+    "start": 34.0,
+    "end": 34.3,
+    "probability": 0.47
+  },
+  {
+    "word": "بناء",
+    "start": 34.3,
+    "end": 34.58,
+    "probability": 0.78
+  },
+  {
+    "word": "الشاشة",
+    "start": 34.58,
+    "end": 35.28,
+    "probability": 0.96
+  },
+  {
+    "word": "بالبستهد",
+    "start": 35.28,
+    "end": 36.08,
+    "probability": 0.69
+  },
+  {
+    "word": "في",
+    "start": 36.08,
+    "end": 36.22,
+    "probability": 0.56
+  },
+  {
+    "word": "التكسنوض",
+    "start": 36.22,
+    "end": 36.9,
+    "probability": 0.73
+  },
+  {
+    "word": "الوحيد",
+    "start": 36.9,
+    "end": 37.42,
+    "probability": 0.94
+  },
+  {
+    "word": "اللي",
+    "start": 37.42,
+    "end": 37.64,
+    "probability": 0.5
+  },
+  {
+    "word": "تغيير",
+    "start": 37.64,
+    "end": 38.08,
+    "probability": 0.71
+  },
+  {
+    "word": "في",
+    "start": 38.08,
+    "end": 38.28,
+    "probability": 0.98
+  },
+  {
+    "word": "أجزاء",
+    "start": 38.28,
+    "end": 38.76,
+    "probability": 0.85
+  },
+  {
+    "word": "من",
+    "start": 38.76,
+    "end": 38.98,
+    "probability": 0.99
+  },
+  {
+    "word": "المليثانية",
+    "start": 38.98,
+    "end": 40.12,
+    "probability": 0.71
+  },
+  {
+    "word": "الدرسل",
+    "start": 40.12,
+    "end": 40.84,
+    "probability": 0.79
+  },
+  {
+    "word": "معماري",
+    "start": 40.84,
+    "end": 41.34,
+    "probability": 0.59
+  },
+  {
+    "word": "هنا",
+    "start": 41.34,
+    "end": 41.56,
+    "probability": 0.83
+  },
+  {
+    "word": "لما",
+    "start": 41.56,
+    "end": 42.2,
+    "probability": 0.69
+  },
+  {
+    "word": "تبني",
+    "start": 42.2,
+    "end": 42.54,
+    "probability": 0.87
+  },
+  {
+    "word": "كاستم",
+    "start": 42.54,
+    "end": 43.02,
+    "probability": 0.54
+  },
+  {
+    "word": "Views",
+    "start": 43.02,
+    "end": 43.5,
+    "probability": 0.51
+  },
+  {
+    "word": "أو",
+    "start": 43.5,
+    "end": 43.72,
+    "probability": 0.75
+  },
+  {
+    "word": "PS",
+    "start": 43.72,
+    "end": 44.08,
+    "probability": 0.28
+  },
+  {
+    "word": "widgets",
+    "start": 44.08,
+    "end": 44.64,
+    "probability": 0.28
+  },
+  {
+    "word": "للنسخ",
+    "start": 44.64,
+    "end": 45.24,
+    "probability": 0.74
+  },
+  {
+    "word": "الجديدة",
+    "start": 45.24,
+    "end": 45.8,
+    "probability": 0.9
+  },
+  {
+    "word": "بطل",
+    "start": 45.8,
+    "end": 46.56,
+    "probability": 0.78
+  },
+  {
+    "word": "تعمل",
+    "start": 46.56,
+    "end": 47.02,
+    "probability": 0.8
+  },
+  {
+    "word": "over",
+    "start": 47.02,
+    "end": 47.24,
+    "probability": 0.81
+  },
+  {
+    "word": "-componentizing",
+    "start": 47.24,
+    "end": 48.34,
+    "probability": 0.68
+  },
+  {
+    "word": "أو",
+    "start": 48.34,
+    "end": 48.64,
+    "probability": 0.94
+  },
+  {
+    "word": "تعتمد",
+    "start": 48.64,
+    "end": 49.28,
+    "probability": 0.87
+  },
+  {
+    "word": "على",
+    "start": 49.28,
+    "end": 49.42,
+    "probability": 0.98
+  },
+  {
+    "word": "D",
+    "start": 49.42,
+    "end": 49.68,
+    "probability": 0.24
+  },
+  {
+    "word": "-Props",
+    "start": 49.68,
+    "end": 50.06,
+    "probability": 0.56
+  },
+  {
+    "word": "استخدم",
+    "start": 50.06,
+    "end": 51.12,
+    "probability": 0.88
+  },
+  {
+    "word": "ريكتف",
+    "start": 51.12,
+    "end": 51.76,
+    "probability": 0.76
+  },
+  {
+    "word": "Prometheus",
+    "start": 51.76,
+    "end": 52.26,
+    "probability": 0.29
+  },
+  {
+    "word": "مباشرة",
+    "start": 52.26,
+    "end": 53.0,
+    "probability": 0.95
+  },
+  {
+    "word": "وستمتع",
+    "start": 53.0,
+    "end": 54.2,
+    "probability": 0.8
+  },
+  {
+    "word": "بزيرو",
+    "start": 54.2,
+    "end": 54.74,
+    "probability": 0.64
+  },
+  {
+    "word": "Virtual",
+    "start": 54.74,
+    "end": 55.04,
+    "probability": 0.01
+  },
+  {
+    "word": "DOM",
+    "start": 55.04,
+    "end": 55.36,
+    "probability": 0.09
+  },
+  {
+    "word": "Overhead",
+    "start": 55.36,
+    "end": 56.02,
+    "probability": 0.74
+  },
+  {
+    "word": "وبطارية",
+    "start": 56.02,
+    "end": 56.94,
+    "probability": 0.59
+  },
+  {
+    "word": "أجهزتك",
+    "start": 56.94,
+    "end": 57.6,
+    "probability": 0.72
+  },
+  {
+    "word": "حتف",
+    "start": 57.6,
+    "end": 57.98,
+    "probability": 0.69
+  },
+  {
+    "word": "ظلبار",
+    "start": 57.98,
+    "end": 58.5,
+    "probability": 0.61
+  },
+  {
+    "word": "ده",
+    "start": 58.5,
+    "end": 58.74,
+    "probability": 0.44
+  },
+  {
+    "word": "مهما",
+    "start": 58.74,
+    "end": 59.24,
+    "probability": 0.68
+  },
+  {
+    "word": "ضخمت",
+    "start": 59.24,
+    "end": 59.8,
+    "probability": 0.87
+  },
+  {
+    "word": "البيعنات",
+    "start": 59.8,
+    "end": 60.46,
+    "probability": 0.7
+  },
+  {
+    "word": "المستقبل",
+    "start": 60.46,
+    "end": 61.22,
+    "probability": 0.9
+  },
+  {
+    "word": "فيودو",
+    "start": 61.22,
+    "end": 61.82,
+    "probability": 0.47
+  },
+  {
+    "word": "تسعط",
+    "start": 61.82,
+    "end": 62.3,
+    "probability": 0.72
+  },
+  {
+    "word": "عشر",
+    "start": 62.3,
+    "end": 62.62,
+    "probability": 0.79
+  },
+  {
+    "word": "عشرين",
+    "start": 62.62,
+    "end": 63.26,
+    "probability": 0.9
+  },
+  {
+    "word": "مبني",
+    "start": 63.26,
+    "end": 63.98,
+    "probability": 0.78
+  },
+  {
+    "word": "على",
+    "start": 63.98,
+    "end": 64.14,
+    "probability": 0.78
+  },
+  {
+    "word": "الكفاء",
+    "start": 64.14,
+    "end": 64.68,
+    "probability": 0.88
+  },
+  {
+    "word": "القصوى",
+    "start": 64.68,
+    "end": 65.34,
+    "probability": 0.81
+  },
+  {
+    "word": "والأداء",
+    "start": 65.34,
+    "end": 65.9,
+    "probability": 0.69
+  },
+  {
+    "word": "العالي",
+    "start": 65.9,
+    "end": 66.74,
+    "probability": 0.88
+  },
+  {
+    "word": "احفى",
+    "start": 66.74,
+    "end": 67.18,
+    "probability": 0.62
+  },
+  {
+    "word": "بريل",
+    "start": 67.18,
+    "end": 67.52,
+    "probability": 0.5
+  },
+  {
+    "word": "ده",
+    "start": 67.52,
+    "end": 67.64,
+    "probability": 0.62
+  },
+  {
+    "word": "عندك",
+    "start": 67.64,
+    "end": 68.08,
+    "probability": 0.86
+  },
+  {
+    "word": "كمرجة",
+    "start": 68.08,
+    "end": 68.68,
+    "probability": 0.66
+  },
+  {
+    "word": "وشيء",
+    "start": 68.68,
+    "end": 69.26,
+    "probability": 0.52
+  },
+  {
+    "word": "رو",
+    "start": 69.26,
+    "end": 69.3,
+    "probability": 0.53
+  },
+  {
+    "word": "لزميلك",
+    "start": 69.3,
+    "end": 69.84,
+    "probability": 0.79
+  },
+  {
+    "word": "الأودو",
+    "start": 69.84,
+    "end": 70.24,
+    "probability": 0.44
+  },
+  {
+    "word": "Developer",
+    "start": 70.24,
+    "end": 70.74,
+    "probability": 0.0
+  },
+  {
+    "word": "اللي",
+    "start": 70.74,
+    "end": 71.16,
+    "probability": 0.53
+  },
+  {
+    "word": "لس",
+    "start": 71.16,
+    "end": 71.36,
+    "probability": 0.39
+  },
+  {
+    "word": "مطورة",
+    "start": 71.36,
+    "end": 71.86,
+    "probability": 0.54
+  },
+  {
+    "word": "في",
+    "start": 71.86,
+    "end": 72.14,
+    "probability": 0.99
+  },
+  {
+    "word": "أداء",
+    "start": 72.14,
+    "end": 72.42,
+    "probability": 0.85
+  },
+  {
+    "word": "الواجهات",
+    "start": 72.42,
+    "end": 73.16,
+    "probability": 0.9
+  }
+]

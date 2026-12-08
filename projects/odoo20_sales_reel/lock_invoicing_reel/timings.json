@@ -1,0 +1,34 @@
+[
+  {
+    "idx": 0,
+    "name": "Hook",
+    "dur": 11.71,
+    "start": 0.0,
+    "end": 11.96,
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_sales_reel\\lock_invoicing_reel\\scene_0.wav"
+  },
+  {
+    "idx": 1,
+    "name": "Feature_Solution",
+    "dur": 14.93,
+    "start": 11.96,
+    "end": 27.14,
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_sales_reel\\lock_invoicing_reel\\scene_1.wav"
+  },
+  {
+    "idx": 2,
+    "name": "Business_Impact",
+    "dur": 11.98,
+    "start": 27.14,
+    "end": 39.37,
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_sales_reel\\lock_invoicing_reel\\scene_2.wav"
+  },
+  {
+    "idx": 3,
+    "name": "Outro_CTA",
+    "dur": 9.07,
+    "start": 39.37,
+    "end": 48.69,
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_sales_reel\\lock_invoicing_reel\\scene_3.wav"
+  }
+]

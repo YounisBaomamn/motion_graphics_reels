@@ -1,0 +1,158 @@
+[
+  {
+    "word": "هل",
+    "start": 0.0,
+    "end": 0.38,
+    "probability": 0.95
+  },
+  {
+    "word": "تعلموا",
+    "start": 0.38,
+    "end": 0.84,
+    "probability": 0.8
+  },
+  {
+    "word": "أنك",
+    "start": 0.84,
+    "end": 1.1,
+    "probability": 0.92
+  },
+  {
+    "word": "تستطيع",
+    "start": 1.1,
+    "end": 1.6,
+    "probability": 0.95
+  },
+  {
+    "word": "صناء",
+    "start": 1.6,
+    "end": 2.08,
+    "probability": 0.37
+  },
+  {
+    "word": "تريلز",
+    "start": 2.08,
+    "end": 2.62,
+    "probability": 0.71
+  },
+  {
+    "word": "متحركة",
+    "start": 2.62,
+    "end": 3.34,
+    "probability": 0.88
+  },
+  {
+    "word": "بالكامل",
+    "start": 3.34,
+    "end": 4.04,
+    "probability": 0.87
+  },
+  {
+    "word": "بصوت",
+    "start": 4.04,
+    "end": 4.78,
+    "probability": 0.65
+  },
+  {
+    "word": "وسينري",
+    "start": 4.78,
+    "end": 5.44,
+    "probability": 0.45
+  },
+  {
+    "word": "وتحريك",
+    "start": 5.44,
+    "end": 6.12,
+    "probability": 0.7
+  },
+  {
+    "word": "تلقائي",
+    "start": 6.12,
+    "end": 6.84,
+    "probability": 0.71
+  },
+  {
+    "word": "وبدون",
+    "start": 6.84,
+    "end": 7.54,
+    "probability": 0.61
+  },
+  {
+    "word": "أي",
+    "start": 7.54,
+    "end": 7.78,
+    "probability": 0.51
+  },
+  {
+    "word": "تكلفة؟",
+    "start": 7.78,
+    "end": 8.62,
+    "probability": 0.72
+  },
+  {
+    "word": "الحل",
+    "start": 9.22,
+    "end": 9.66,
+    "probability": 0.55
+  },
+  {
+    "word": "هنا",
+    "start": 9.66,
+    "end": 9.94,
+    "probability": 0.25
+  },
+  {
+    "word": "داخل",
+    "start": 9.94,
+    "end": 10.36,
+    "probability": 0.89
+  },
+  {
+    "word": "كوكل",
+    "start": 10.36,
+    "end": 10.74,
+    "probability": 0.53
+  },
+  {
+    "word": "أن",
+    "start": 10.74,
+    "end": 10.96,
+    "probability": 0.82
+  },
+  {
+    "word": "تيجرافيتي",
+    "start": 10.96,
+    "end": 11.88,
+    "probability": 0.58
+  },
+  {
+    "word": "بكود",
+    "start": 11.88,
+    "end": 12.64,
+    "probability": 0.75
+  },
+  {
+    "word": "بسيط",
+    "start": 12.64,
+    "end": 13.2,
+    "probability": 0.75
+  },
+  {
+    "word": "وبأقل",
+    "start": 13.2,
+    "end": 13.84,
+    "probability": 0.5
+  },
+  {
+    "word": "من",
+    "start": 13.84,
+    "end": 14.0,
+    "probability": 0.95
+  },
+  {
+    "word": "دقيقة",
+    "start": 14.0,
+    "end": 14.5,
+    "probability": 0.9
+  }
+]

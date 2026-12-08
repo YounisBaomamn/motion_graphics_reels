@@ -1,0 +1,6 @@
+file 'D:/motion_graphics_reels/projects/odoo20_sales_reel/scene_0.wav'
+file 'D:/motion_graphics_reels/projects/odoo20_sales_reel/scene_1.wav'
+file 'D:/motion_graphics_reels/projects/odoo20_sales_reel/scene_2.wav'
+file 'D:/motion_graphics_reels/projects/odoo20_sales_reel/scene_3.wav'
+file 'D:/motion_graphics_reels/projects/odoo20_sales_reel/scene_4.wav'
+file 'D:/motion_graphics_reels/projects/odoo20_sales_reel/scene_5.wav'

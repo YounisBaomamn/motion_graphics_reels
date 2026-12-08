@@ -1,0 +1,398 @@
+[
+  {
+    "word": "في",
+    "sentence_id": "s1_hook",
+    "start": 0.0,
+    "end": 0.17
+  },
+  {
+    "word": "Odoo",
+    "sentence_id": "s1_hook",
+    "start": 0.31,
+    "end": 0.64
+  },
+  {
+    "word": "20",
+    "sentence_id": "s1_hook",
+    "start": 0.73,
+    "end": 1.23
+  },
+  {
+    "word": "وإطار",
+    "sentence_id": "s1_hook",
+    "start": 1.5,
+    "end": 2.08
+  },
+  {
+    "word": "OWL",
+    "sentence_id": "s1_hook",
+    "start": 2.18,
+    "end": 2.94
+  },
+  {
+    "word": "3",
+    "sentence_id": "s1_hook",
+    "start": 3.13,
+    "end": 3.46
+  },
+  {
+    "word": "أودو",
+    "sentence_id": "s1_hook",
+    "start": 3.76,
+    "end": 4.19
+  },
+  {
+    "word": "حذفت",
+    "sentence_id": "s1_hook",
+    "start": 4.27,
+    "end": 4.74
+  },
+  {
+    "word": "رسمياً",
+    "sentence_id": "s1_hook",
+    "start": 4.79,
+    "end": 5.43
+  },
+  {
+    "word": "أهم",
+    "sentence_id": "s1_hook",
+    "start": 5.53,
+    "end": 5.86
+  },
+  {
+    "word": "ميزة",
+    "sentence_id": "s1_hook",
+    "start": 5.94,
+    "end": 6.27
+  },
+  {
+    "word": "كان",
+    "sentence_id": "s1_hook",
+    "start": 6.33,
+    "end": 6.56
+  },
+  {
+    "word": "يعتمد",
+    "sentence_id": "s1_hook",
+    "start": 6.62,
+    "end": 7.12
+  },
+  {
+    "word": "عليها",
+    "sentence_id": "s1_hook",
+    "start": 7.19,
+    "end": 7.49
+  },
+  {
+    "word": "المطورين",
+    "sentence_id": "s1_hook",
+    "start": 7.51,
+    "end": 8.38
+  },
+  {
+    "word": "وهي",
+    "sentence_id": "s1_hook",
+    "start": 8.52,
+    "end": 8.9
+  },
+  {
+    "word": "this",
+    "sentence_id": "s1_hook",
+    "start": 8.97,
+    "end": 9.24
+  },
+  {
+    "word": "env",
+    "sentence_id": "s1_hook",
+    "start": 9.44,
+    "end": 10.29
+  },
+  {
+    "word": "سابقاً",
+    "sentence_id": "s2_problem",
+    "start": 11.84,
+    "end": 12.58
+  },
+  {
+    "word": "كنا",
+    "sentence_id": "s2_problem",
+    "start": 12.71,
+    "end": 13.03
+  },
+  {
+    "word": "نشارك",
+    "sentence_id": "s2_problem",
+    "start": 13.06,
+    "end": 13.55
+  },
+  {
+    "word": "البيانات",
+    "sentence_id": "s2_problem",
+    "start": 13.62,
+    "end": 14.19
+  },
+  {
+    "word": "عبر",
+    "sentence_id": "s2_problem",
+    "start": 14.27,
+    "end": 14.55
+  },
+  {
+    "word": "useSubEnv",
+    "sentence_id": "s2_problem",
+    "start": 14.65,
+    "end": 15.55
+  },
+  {
+    "word": "ونقرأها",
+    "sentence_id": "s2_problem",
+    "start": 15.82,
+    "end": 16.62
+  },
+  {
+    "word": "من",
+    "sentence_id": "s2_problem",
+    "start": 16.69,
+    "end": 16.83
+  },
+  {
+    "word": "this",
+    "sentence_id": "s2_problem",
+    "start": 16.89,
+    "end": 17.12
+  },
+  {
+    "word": "env",
+    "sentence_id": "s2_problem",
+    "start": 17.32,
+    "end": 17.87
+  },
+  {
+    "word": "وهذا",
+    "sentence_id": "s2_problem",
+    "start": 18.24,
+    "end": 18.75
+  },
+  {
+    "word": "كان",
+    "sentence_id": "s2_problem",
+    "start": 18.82,
+    "end": 19.03
+  },
+  {
+    "word": "يسبب",
+    "sentence_id": "s2_problem",
+    "start": 19.09,
+    "end": 19.71
+  },
+  {
+    "word": "فوضى",
+    "sentence_id": "s2_problem",
+    "start": 19.78,
+    "end": 20.22
+  },
+  {
+    "word": "وتداخل",
+    "sentence_id": "s2_problem",
+    "start": 20.28,
+    "end": 21.05
+  },
+  {
+    "word": "في",
+    "sentence_id": "s2_problem",
+    "start": 21.13,
+    "end": 21.2
+  },
+  {
+    "word": "الـ",
+    "sentence_id": "s2_problem",
+    "start": 21.23,
+    "end": 21.32
+  },
+  {
+    "word": "State",
+    "sentence_id": "s2_problem",
+    "start": 21.38,
+    "end": 21.78
+  },
+  {
+    "word": "العامة",
+    "sentence_id": "s2_problem",
+    "start": 21.8,
+    "end": 22.36
+  },
+  {
+    "word": "الآن",
+    "sentence_id": "s3_plugins",
+    "start": 23.87,
+    "end": 24.42
+  },
+  {
+    "word": "التحول",
+    "sentence_id": "s3_plugins",
+    "start": 24.51,
+    "end": 25.12
+  },
+  {
+    "word": "صار",
+    "sentence_id": "s3_plugins",
+    "start": 25.2,
+    "end": 25.43
+  },
+  {
+    "word": "كامل",
+    "sentence_id": "s3_plugins",
+    "start": 25.51,
+    "end": 25.9
+  },
+  {
+    "word": "إلى",
+    "sentence_id": "s3_plugins",
+    "start": 25.97,
+    "end": 26.15
+  },
+  {
+    "word": "نظام",
+    "sentence_id": "s3_plugins",
+    "start": 26.21,
+    "end": 26.5
+  },
+  {
+    "word": "الـ",
+    "sentence_id": "s3_plugins",
+    "start": 26.56,
+    "end": 26.63
+  },
+  {
+    "word": "Plugins",
+    "sentence_id": "s3_plugins",
+    "start": 26.67,
+    "end": 27.24
+  },
+  {
+    "word": "الصريح",
+    "sentence_id": "s3_plugins",
+    "start": 27.32,
+    "end": 27.86
+  },
+  {
+    "word": "والمحكوم",
+    "sentence_id": "s3_plugins",
+    "start": 27.92,
+    "end": 28.62
+  },
+  {
+    "word": "بضغطة",
+    "sentence_id": "s4_action",
+    "start": 30.14,
+    "end": 30.61
+  },
+  {
+    "word": "واحدة",
+    "sentence_id": "s4_action",
+    "start": 30.68,
+    "end": 31.25
+  },
+  {
+    "word": "تستدعي",
+    "sentence_id": "s4_action",
+    "start": 31.33,
+    "end": 32.05
+  },
+  {
+    "word": "usePlugin",
+    "sentence_id": "s4_action",
+    "start": 32.12,
+    "end": 32.8
+  },
+  {
+    "word": "ويصير",
+    "sentence_id": "s4_action",
+    "start": 32.88,
+    "end": 33.34
+  },
+  {
+    "word": "كودك",
+    "sentence_id": "s4_action",
+    "start": 33.42,
+    "end": 33.81
+  },
+  {
+    "word": "منظم",
+    "sentence_id": "s4_action",
+    "start": 33.9,
+    "end": 34.45
+  },
+  {
+    "word": "Type-Safe",
+    "sentence_id": "s4_action",
+    "start": 34.57,
+    "end": 35.47
+  },
+  {
+    "word": "ومحمي",
+    "sentence_id": "s4_action",
+    "start": 35.53,
+    "end": 36.13
+  },
+  {
+    "word": "تماماً",
+    "sentence_id": "s4_action",
+    "start": 36.22,
+    "end": 36.88
+  },
+  {
+    "word": "احفظ",
+    "sentence_id": "s5_cta",
+    "start": 38.45,
+    "end": 38.87
+  },
+  {
+    "word": "هذا",
+    "sentence_id": "s5_cta",
+    "start": 38.95,
+    "end": 39.21
+  },
+  {
+    "word": "المرجع",
+    "sentence_id": "s5_cta",
+    "start": 39.23,
+    "end": 39.76
+  },
+  {
+    "word": "لتطوير",
+    "sentence_id": "s5_cta",
+    "start": 39.82,
+    "end": 40.35
+  },
+  {
+    "word": "موديولاتك",
+    "sentence_id": "s5_cta",
+    "start": 40.41,
+    "end": 41.09
+  },
+  {
+    "word": "القادمة",
+    "sentence_id": "s5_cta",
+    "start": 41.17,
+    "end": 41.82
+  },
+  {
+    "word": "وتابع",
+    "sentence_id": "s5_cta",
+    "start": 41.91,
+    "end": 42.47
+  },
+  {
+    "word": "الحساب",
+    "sentence_id": "s5_cta",
+    "start": 42.5,
+    "end": 43.08
+  },
+  {
+    "word": "للمزيد",
+    "sentence_id": "s5_cta",
+    "start": 43.15,
+    "end": 43.76
+  }
+]

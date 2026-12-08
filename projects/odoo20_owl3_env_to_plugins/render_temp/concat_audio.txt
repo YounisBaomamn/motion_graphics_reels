@@ -1,0 +1,5 @@
+file 'scene_0_voice.wav'
+file 'scene_1_voice.wav'
+file 'scene_2_voice.wav'
+file 'scene_3_voice.wav'
+file 'scene_4_voice.wav'

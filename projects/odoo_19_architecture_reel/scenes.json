@@ -1,0 +1,175 @@
+[
+  {
+    "words": [
+      {
+        "word": "هل",
+        "start": 0.0,
+        "end": 0.4,
+        "probability": 0.94
+      },
+      {
+        "word": "تعتقد",
+        "start": 0.4,
+        "end": 0.88,
+        "probability": 0.77
+      },
+      {
+        "word": "أن",
+        "start": 0.88,
+        "end": 1.14,
+        "probability": 0.9
+      },
+      {
+        "word": "نظام",
+        "start": 1.14,
+        "end": 1.56,
+        "probability": 0.82
+      },
+      {
+        "word": "أود",
+        "start": 1.56,
+        "end": 1.84,
+        "probability": 0.55
+      }
+    ],
+    "start": 0.0,
+    "end": 2.09,
+    "text": "هل تعتقد أن نظام أود"
+  },
+  {
+    "words": [
+      {
+        "word": "تسعة",
+        "start": 1.84,
+        "end": 2.28,
+        "probability": 0.61
+      },
+      {
+        "word": "عشر",
+        "start": 2.28,
+        "end": 2.58,
+        "probability": 0.91
+      },
+      {
+        "word": "مجرد",
+        "start": 2.58,
+        "end": 3.12,
+        "probability": 0.92
+      },
+      {
+        "word": "تحديث",
+        "start": 3.12,
+        "end": 3.64,
+        "probability": 0.89
+      },
+      {
+        "word": "نعادي؟",
+        "start": 3.64,
+        "end": 4.4,
+        "probability": 0.65
+      }
+    ],
+    "start": 1.84,
+    "end": 5.02,
+    "text": "تسعة عشر مجرد تحديث نعادي؟"
+  },
+  {
+    "words": [
+      {
+        "word": "الحقيقة",
+        "start": 5.02,
+        "end": 5.8,
+        "probability": 0.97
+      },
+      {
+        "word": "أنه",
+        "start": 5.8,
+        "end": 6.24,
+        "probability": 0.92
+      },
+      {
+        "word": "يغير",
+        "start": 6.24,
+        "end": 6.72,
+        "probability": 0.9
+      },
+      {
+        "word": "قواعد",
+        "start": 6.72,
+        "end": 7.34,
+        "probability": 0.59
+      },
+      {
+        "word": "ادارة",
+        "start": 7.34,
+        "end": 7.86,
+        "probability": 0.75
+      }
+    ],
+    "start": 5.02,
+    "end": 8.11,
+    "text": "الحقيقة أنه يغير قواعد ادارة"
+  },
+  {
+    "words": [
+      {
+        "word": "الأعمال",
+        "start": 7.86,
+        "end": 8.32,
+        "probability": 0.84
+      },
+      {
+        "word": "بكامل",
+        "start": 8.32,
+        "end": 9.14,
+        "probability": 0.76
+      },
+      {
+        "word": "عبر",
+        "start": 9.14,
+        "end": 9.66,
+        "probability": 0.96
+      },
+      {
+        "word": "الذكاء",
+        "start": 9.66,
+        "end": 10.12,
+        "probability": 0.83
+      },
+      {
+        "word": "الاستنعاية",
+        "start": 10.12,
+        "end": 11.0,
+        "probability": 0.64
+      }
+    ],
+    "start": 7.86,
+    "end": 11.25,
+    "text": "الأعمال بكامل عبر الذكاء الاستنعاية"
+  },
+  {
+    "words": [
+      {
+        "word": "وأدوات",
+        "start": 11.0,
+        "end": 11.5,
+        "probability": 0.89
+      },
+      {
+        "word": "الأدمتة",
+        "start": 11.5,
+        "end": 12.12,
+        "probability": 0.66
+      },
+      {
+        "word": "الفورية.",
+        "start": 12.12,
+        "end": 12.72,
+        "probability": 0.96
+      }
+    ],
+    "start": 11.0,
+    "end": 12.97,
+    "text": "وأدوات الأدمتة الفورية."
+  }
+]

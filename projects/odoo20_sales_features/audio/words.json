@@ -1,0 +1,602 @@
+[
+  {
+    "word": "هل",
+    "start": 0.0,
+    "end": 0.313,
+    "section": "p_1"
+  },
+  {
+    "word": "ما",
+    "start": 0.337,
+    "end": 0.418,
+    "section": "p_1"
+  },
+  {
+    "word": "زلت",
+    "start": 0.499,
+    "end": 0.697,
+    "section": "p_1"
+  },
+  {
+    "word": "تضيع",
+    "start": 0.72,
+    "end": 1.01,
+    "section": "p_1"
+  },
+  {
+    "word": "وقتك",
+    "start": 1.033,
+    "end": 1.358,
+    "section": "p_1"
+  },
+  {
+    "word": "في",
+    "start": 1.451,
+    "end": 1.509,
+    "section": "p_1"
+  },
+  {
+    "word": "عروض",
+    "start": 1.544,
+    "end": 1.776,
+    "section": "p_1"
+  },
+  {
+    "word": "الأسعار",
+    "start": 1.823,
+    "end": 2.415,
+    "section": "p_1"
+  },
+  {
+    "word": "والتسعير",
+    "start": 2.508,
+    "end": 3.146,
+    "section": "p_1"
+  },
+  {
+    "word": "اليدوي",
+    "start": 3.204,
+    "end": 3.808,
+    "section": "p_1"
+  },
+  {
+    "word": "أودو",
+    "start": 3.831,
+    "end": 4.18,
+    "section": "p_1"
+  },
+  {
+    "word": "عشرين",
+    "start": 4.249,
+    "end": 4.795,
+    "section": "p_1"
+  },
+  {
+    "word": "غيّر",
+    "start": 4.911,
+    "end": 5.248,
+    "section": "p_1"
+  },
+  {
+    "word": "قواعد",
+    "start": 5.329,
+    "end": 5.724,
+    "section": "p_1"
+  },
+  {
+    "word": "المبيعات",
+    "start": 5.782,
+    "end": 6.49,
+    "section": "p_1"
+  },
+  {
+    "word": "بالكامل",
+    "start": 6.583,
+    "end": 7.291,
+    "section": "p_1"
+  },
+  {
+    "word": "أول",
+    "start": 7.941,
+    "end": 8.324,
+    "section": "p_2"
+  },
+  {
+    "word": "ميزة:",
+    "start": 8.359,
+    "end": 8.835,
+    "section": "p_2"
+  },
+  {
+    "word": "شاشة",
+    "start": 9.009,
+    "end": 9.415,
+    "section": "p_2"
+  },
+  {
+    "word": "المبيعات",
+    "start": 9.45,
+    "end": 10.008,
+    "section": "p_2"
+  },
+  {
+    "word": "الجديدة",
+    "start": 10.066,
+    "end": 10.681,
+    "section": "p_2"
+  },
+  {
+    "word": "تعطيك",
+    "start": 10.797,
+    "end": 11.238,
+    "section": "p_2"
+  },
+  {
+    "word": "ملخص",
+    "start": 11.308,
+    "end": 11.726,
+    "section": "p_2"
+  },
+  {
+    "word": "لحظي",
+    "start": 11.842,
+    "end": 12.132,
+    "section": "p_2"
+  },
+  {
+    "word": "للطلبات",
+    "start": 12.202,
+    "end": 12.957,
+    "section": "p_2"
+  },
+  {
+    "word": "وتقدر",
+    "start": 12.98,
+    "end": 13.641,
+    "section": "p_2"
+  },
+  {
+    "word": "تفلتر",
+    "start": 13.711,
+    "end": 14.152,
+    "section": "p_2"
+  },
+  {
+    "word": "الفواتير",
+    "start": 14.199,
+    "end": 14.849,
+    "section": "p_2"
+  },
+  {
+    "word": "والتسليم",
+    "start": 14.907,
+    "end": 15.569,
+    "section": "p_2"
+  },
+  {
+    "word": "بضغطة",
+    "start": 15.627,
+    "end": 16.068,
+    "section": "p_2"
+  },
+  {
+    "word": "واحدة",
+    "start": 16.126,
+    "end": 16.672,
+    "section": "p_2"
+  },
+  {
+    "word": "ثاني",
+    "start": 17.322,
+    "end": 17.705,
+    "section": "p_3"
+  },
+  {
+    "word": "ميزة",
+    "start": 17.763,
+    "end": 18.019,
+    "section": "p_3"
+  },
+  {
+    "word": "رهيبة:",
+    "start": 18.065,
+    "end": 18.587,
+    "section": "p_3"
+  },
+  {
+    "word": "تقدر",
+    "start": 18.68,
+    "end": 19.005,
+    "section": "p_3"
+  },
+  {
+    "word": "تضيف",
+    "start": 19.087,
+    "end": 19.389,
+    "section": "p_3"
+  },
+  {
+    "word": "بنود",
+    "start": 19.481,
+    "end": 19.783,
+    "section": "p_3"
+  },
+  {
+    "word": "وصف",
+    "start": 19.841,
+    "end": 20.19,
+    "section": "p_3"
+  },
+  {
+    "word": "وسعر",
+    "start": 20.306,
+    "end": 20.735,
+    "section": "p_3"
+  },
+  {
+    "word": "مباشرة",
+    "start": 20.805,
+    "end": 21.444,
+    "section": "p_3"
+  },
+  {
+    "word": "في",
+    "start": 21.478,
+    "end": 21.571,
+    "section": "p_3"
+  },
+  {
+    "word": "عرض",
+    "start": 21.641,
+    "end": 21.838,
+    "section": "p_3"
+  },
+  {
+    "word": "السعر",
+    "start": 21.896,
+    "end": 22.291,
+    "section": "p_3"
+  },
+  {
+    "word": "بدون",
+    "start": 22.384,
+    "end": 22.697,
+    "section": "p_3"
+  },
+  {
+    "word": "ما",
+    "start": 22.732,
+    "end": 22.814,
+    "section": "p_3"
+  },
+  {
+    "word": "تحتاج",
+    "start": 22.883,
+    "end": 23.336,
+    "section": "p_3"
+  },
+  {
+    "word": "تنشئ",
+    "start": 23.429,
+    "end": 23.916,
+    "section": "p_3"
+  },
+  {
+    "word": "منتج",
+    "start": 24.009,
+    "end": 24.334,
+    "section": "p_3"
+  },
+  {
+    "word": "جديد",
+    "start": 24.369,
+    "end": 24.706,
+    "section": "p_3"
+  },
+  {
+    "word": "في",
+    "start": 24.764,
+    "end": 24.834,
+    "section": "p_3"
+  },
+  {
+    "word": "النظام",
+    "start": 24.857,
+    "end": 25.356,
+    "section": "p_3"
+  },
+  {
+    "word": "ثالثاً:",
+    "start": 26.006,
+    "end": 26.691,
+    "section": "p_4"
+  },
+  {
+    "word": "قوائم",
+    "start": 26.761,
+    "end": 27.097,
+    "section": "p_4"
+  },
+  {
+    "word": "الأسعار",
+    "start": 27.144,
+    "end": 27.643,
+    "section": "p_4"
+  },
+  {
+    "word": "صارت",
+    "start": 27.736,
+    "end": 28.049,
+    "section": "p_4"
+  },
+  {
+    "word": "تدعم",
+    "start": 28.084,
+    "end": 28.467,
+    "section": "p_4"
+  },
+  {
+    "word": "التقويم",
+    "start": 28.514,
+    "end": 29.001,
+    "section": "p_4"
+  },
+  {
+    "word": "الزمني",
+    "start": 29.036,
+    "end": 29.57,
+    "section": "p_4"
+  },
+  {
+    "word": "يعني",
+    "start": 29.652,
+    "end": 29.872,
+    "section": "p_4"
+  },
+  {
+    "word": "تحدد",
+    "start": 29.919,
+    "end": 30.371,
+    "section": "p_4"
+  },
+  {
+    "word": "خصومات",
+    "start": 30.453,
+    "end": 31.033,
+    "section": "p_4"
+  },
+  {
+    "word": "المواسم",
+    "start": 31.08,
+    "end": 31.718,
+    "section": "p_4"
+  },
+  {
+    "word": "والعروض",
+    "start": 31.799,
+    "end": 32.345,
+    "section": "p_4"
+  },
+  {
+    "word": "بتاريخ",
+    "start": 32.473,
+    "end": 32.891,
+    "section": "p_4"
+  },
+  {
+    "word": "بداية",
+    "start": 32.96,
+    "end": 33.355,
+    "section": "p_4"
+  },
+  {
+    "word": "ونهاية",
+    "start": 33.402,
+    "end": 33.97,
+    "section": "p_4"
+  },
+  {
+    "word": "تلقائياً",
+    "start": 34.017,
+    "end": 34.922,
+    "section": "p_4"
+  },
+  {
+    "word": "وكمان",
+    "start": 35.572,
+    "end": 36.118,
+    "section": "p_5"
+  },
+  {
+    "word": "تقدر",
+    "start": 36.234,
+    "end": 36.594,
+    "section": "p_5"
+  },
+  {
+    "word": "تبدّل",
+    "start": 36.64,
+    "end": 37.128,
+    "section": "p_5"
+  },
+  {
+    "word": "بين",
+    "start": 37.209,
+    "end": 37.441,
+    "section": "p_5"
+  },
+  {
+    "word": "شامل",
+    "start": 37.557,
+    "end": 38.033,
+    "section": "p_5"
+  },
+  {
+    "word": "أو",
+    "start": 38.126,
+    "end": 38.3,
+    "section": "p_5"
+  },
+  {
+    "word": "غير",
+    "start": 38.37,
+    "end": 38.591,
+    "section": "p_5"
+  },
+  {
+    "word": "شامل",
+    "start": 38.683,
+    "end": 39.078,
+    "section": "p_5"
+  },
+  {
+    "word": "الضريبة",
+    "start": 39.194,
+    "end": 39.856,
+    "section": "p_5"
+  },
+  {
+    "word": "وتختار",
+    "start": 39.914,
+    "end": 40.599,
+    "section": "p_5"
+  },
+  {
+    "word": "وحدة",
+    "start": 40.692,
+    "end": 41.11,
+    "section": "p_5"
+  },
+  {
+    "word": "القياس",
+    "start": 41.168,
+    "end": 41.772,
+    "section": "p_5"
+  },
+  {
+    "word": "من",
+    "start": 41.946,
+    "end": 42.132,
+    "section": "p_5"
+  },
+  {
+    "word": "الكتالوج",
+    "start": 42.178,
+    "end": 42.782,
+    "section": "p_5"
+  },
+  {
+    "word": "مباشرة",
+    "start": 42.875,
+    "end": 43.594,
+    "section": "p_5"
+  },
+  {
+    "word": "وتقفل",
+    "start": 43.641,
+    "end": 44.163,
+    "section": "p_5"
+  },
+  {
+    "word": "الطلب",
+    "start": 44.198,
+    "end": 44.593,
+    "section": "p_5"
+  },
+  {
+    "word": "كمفوتر",
+    "start": 44.651,
+    "end": 45.29,
+    "section": "p_5"
+  },
+  {
+    "word": "بالكامل",
+    "start": 45.371,
+    "end": 46.067,
+    "section": "p_5"
+  },
+  {
+    "word": "احفظ",
+    "start": 46.718,
+    "end": 47.031,
+    "section": "p_6"
+  },
+  {
+    "word": "الريل",
+    "start": 47.09,
+    "end": 47.496,
+    "section": "p_6"
+  },
+  {
+    "word": "وتابعني",
+    "start": 47.566,
+    "end": 48.274,
+    "section": "p_6"
+  },
+  {
+    "word": "واكتب",
+    "start": 48.297,
+    "end": 48.703,
+    "section": "p_6"
+  },
+  {
+    "word": "مبيعات",
+    "start": 48.773,
+    "end": 49.319,
+    "section": "p_6"
+  },
+  {
+    "word": "في",
+    "start": 49.365,
+    "end": 49.423,
+    "section": "p_6"
+  },
+  {
+    "word": "التعليقات",
+    "start": 49.458,
+    "end": 50.155,
+    "section": "p_6"
+  },
+  {
+    "word": "لو",
+    "start": 50.271,
+    "end": 50.433,
+    "section": "p_6"
+  },
+  {
+    "word": "حاب",
+    "start": 50.514,
+    "end": 50.665,
+    "section": "p_6"
+  },
+  {
+    "word": "تفاصيل",
+    "start": 50.735,
+    "end": 51.304,
+    "section": "p_6"
+  },
+  {
+    "word": "أكثر",
+    "start": 51.385,
+    "end": 51.78,
+    "section": "p_6"
+  },
+  {
+    "word": "عن",
+    "start": 51.85,
+    "end": 52.001,
+    "section": "p_6"
+  },
+  {
+    "word": "أودو",
+    "start": 52.035,
+    "end": 52.395,
+    "section": "p_6"
+  },
+  {
+    "word": "عشرين",
+    "start": 52.418,
+    "end": 53.173,
+    "section": "p_6"
+  }
+]

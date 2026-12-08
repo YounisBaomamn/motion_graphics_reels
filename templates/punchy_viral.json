@@ -1,0 +1,40 @@
+{
+  "name": "punchy_viral",
+  "display_name": "Punchy Viral Yellow",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "colors": {
+    "background": [15, 15, 15],
+    "surface": [30, 30, 30],
+    "border": [60, 60, 60],
+    "text_primary": [255, 255, 255],
+    "text_muted": [180, 180, 180],
+    "accent_primary": [250, 204, 21],
+    "accent_glow": [253, 224, 71],
+    "accent_secondary": [239, 68, 68]
+  },
+  "fonts": {
+    "title": "D:/motion_graphics_reels/assets/fonts/Cairo.ttf",
+    "body": "D:/motion_graphics_reels/assets/fonts/Cairo.ttf",
+    "fallback": "D:/motion_graphics_reels/assets/fonts/Tajawal-Bold.ttf"
+  },
+  "typography": {
+    "font_size_title": 60,
+    "font_size_body": 76,
+    "highlight_scale": 1.25,
+    "highlight_color": [250, 204, 21],
+    "text_shadow": true
+  },
+  "motion": {
+    "zoom_per_scene": 0.06,
+    "waveform_bars": 40,
+    "waveform_color": [250, 204, 21],
+    "progress_bar_color": [250, 204, 21],
+    "transition": "punch_zoom"
+  },
+  "sfx": {
+    "whoosh_on_scene": true,
+    "pop_on_keyword": true,
+    "ambient_volume": -25
+  }
+}

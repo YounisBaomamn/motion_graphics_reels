@@ -1,0 +1,472 @@
+{
+  "scene0": {
+    "audio_path": "D:\\motion_graphics_reels\\projects\\antigravity_students_reel\\audio\\scene0.wav",
+    "audio_duration": 9.216009,
+    "scene_duration": 9.67,
+    "words": [
+      {
+        "word": "لسهت",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "word": "ذكر",
+        "start": 0.6,
+        "end": 0.92
+      },
+      {
+        "word": "وتشتغل",
+        "start": 0.92,
+        "end": 1.62
+      },
+      {
+        "word": "على",
+        "start": 1.62,
+        "end": 1.76
+      },
+      {
+        "word": "مشريعك",
+        "start": 1.76,
+        "end": 2.46
+      },
+      {
+        "word": "بالنسخ",
+        "start": 2.46,
+        "end": 2.92
+      },
+      {
+        "word": "واللسق",
+        "start": 2.92,
+        "end": 3.56
+      },
+      {
+        "word": "الذكاء",
+        "start": 4.24,
+        "end": 4.84
+      },
+      {
+        "word": "لستناعي",
+        "start": 4.84,
+        "end": 5.52
+      },
+      {
+        "word": "للطلاب",
+        "start": 5.52,
+        "end": 6.12
+      },
+      {
+        "word": "صار",
+        "start": 6.12,
+        "end": 6.42
+      },
+      {
+        "word": "أقوى",
+        "start": 6.42,
+        "end": 6.78
+      },
+      {
+        "word": "بكثير",
+        "start": 6.78,
+        "end": 7.24
+      },
+      {
+        "word": "مع",
+        "start": 7.24,
+        "end": 7.48
+      },
+      {
+        "word": "انتيكرافتي",
+        "start": 7.48,
+        "end": 8.32
+      }
+    ]
+  },
+  "scene1": {
+    "audio_path": "D:\\motion_graphics_reels\\projects\\antigravity_students_reel\\audio\\scene1.wav",
+    "audio_duration": 12.264014,
+    "scene_duration": 12.71,
+    "words": [
+      {
+        "word": "أول",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "word": "ميزة",
+        "start": 0.4,
+        "end": 0.92
+      },
+      {
+        "word": "هي",
+        "start": 0.92,
+        "end": 1.12
+      },
+      {
+        "word": "المهارات",
+        "start": 1.12,
+        "end": 1.82
+      },
+      {
+        "word": "أو",
+        "start": 1.82,
+        "end": 1.98
+      },
+      {
+        "word": "ألسكلز",
+        "start": 1.98,
+        "end": 2.68
+      },
+      {
+        "word": "بدلما",
+        "start": 2.68,
+        "end": 3.98
+      },
+      {
+        "word": "تشرح",
+        "start": 3.98,
+        "end": 4.46
+      },
+      {
+        "word": "لفكاء",
+        "start": 4.46,
+        "end": 5.0
+      },
+      {
+        "word": "الاستناعي",
+        "start": 5.0,
+        "end": 5.68
+      },
+      {
+        "word": "طريقتك",
+        "start": 5.68,
+        "end": 6.36
+      },
+      {
+        "word": "كل",
+        "start": 6.36,
+        "end": 6.6
+      },
+      {
+        "word": "مرة",
+        "start": 6.6,
+        "end": 6.94
+      },
+      {
+        "word": "طعقيه",
+        "start": 6.94,
+        "end": 7.66
+      },
+      {
+        "word": "مهارة",
+        "start": 7.66,
+        "end": 8.14
+      },
+      {
+        "word": "جاهزة",
+        "start": 8.14,
+        "end": 8.78
+      },
+      {
+        "word": "للبحث",
+        "start": 8.78,
+        "end": 9.3
+      },
+      {
+        "word": "أول",
+        "start": 9.3,
+        "end": 9.54
+      },
+      {
+        "word": "برمجة",
+        "start": 9.54,
+        "end": 10.06
+      },
+      {
+        "word": "ويطبقها",
+        "start": 10.06,
+        "end": 10.9
+      },
+      {
+        "word": "بدقة",
+        "start": 10.9,
+        "end": 11.34
+      }
+    ]
+  },
+  "scene2": {
+    "audio_path": "D:\\motion_graphics_reels\\projects\\antigravity_students_reel\\audio\\scene2.wav",
+    "audio_duration": 12.48,
+    "scene_duration": 12.93,
+    "words": [
+      {
+        "word": "فاني",
+        "start": 0.0,
+        "end": 0.56
+      },
+      {
+        "word": "نيزة",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "word": "هي",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "word": "الرقط",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "word": "مع",
+        "start": 1.6,
+        "end": 1.78
+      },
+      {
+        "word": "الانسيبي",
+        "start": 1.78,
+        "end": 2.66
+      },
+      {
+        "word": "تقدر",
+        "start": 3.38,
+        "end": 3.98
+      },
+      {
+        "word": "تربط",
+        "start": 3.98,
+        "end": 4.46
+      },
+      {
+        "word": "محرلك",
+        "start": 4.46,
+        "end": 5.08
+      },
+      {
+        "word": "مباشرة",
+        "start": 5.08,
+        "end": 5.76
+      },
+      {
+        "word": "بملفاتك",
+        "start": 5.76,
+        "end": 6.74
+      },
+      {
+        "word": "قواعد",
+        "start": 6.74,
+        "end": 7.52
+      },
+      {
+        "word": "البيانات",
+        "start": 7.52,
+        "end": 8.22
+      },
+      {
+        "word": "أو",
+        "start": 8.22,
+        "end": 8.62
+      },
+      {
+        "word": "كتها",
+        "start": 8.62,
+        "end": 8.94
+      },
+      {
+        "word": "بعشين",
+        "start": 8.94,
+        "end": 9.48
+      },
+      {
+        "word": "يقرأوا",
+        "start": 9.48,
+        "end": 10.1
+      },
+      {
+        "word": "يفهم",
+        "start": 10.1,
+        "end": 10.42
+      },
+      {
+        "word": "مشروعك",
+        "start": 10.42,
+        "end": 11.12
+      },
+      {
+        "word": "كامل",
+        "start": 11.12,
+        "end": 11.64
+      }
+    ]
+  },
+  "scene3": {
+    "audio_path": "D:\\motion_graphics_reels\\projects\\antigravity_students_reel\\audio\\scene3.wav",
+    "audio_duration": 11.784014,
+    "scene_duration": 12.23,
+    "words": [
+      {
+        "word": "وفالث",
+        "start": 0.0,
+        "end": 0.74
+      },
+      {
+        "word": "ميزة",
+        "start": 0.74,
+        "end": 1.18
+      },
+      {
+        "word": "هي",
+        "start": 1.18,
+        "end": 1.38
+      },
+      {
+        "word": "الوكيل",
+        "start": 1.38,
+        "end": 1.86
+      },
+      {
+        "word": "الذكي",
+        "start": 1.86,
+        "end": 2.28
+      },
+      {
+        "word": "والاجند.",
+        "start": 2.28,
+        "end": 3.0
+      },
+      {
+        "word": "يخطت",
+        "start": 3.7,
+        "end": 4.62
+      },
+      {
+        "word": "يكتب",
+        "start": 4.62,
+        "end": 5.24
+      },
+      {
+        "word": "الكود",
+        "start": 5.24,
+        "end": 5.72
+      },
+      {
+        "word": "يختبره",
+        "start": 5.72,
+        "end": 6.68
+      },
+      {
+        "word": "ويصلح",
+        "start": 6.68,
+        "end": 7.26
+      },
+      {
+        "word": "أخطائه",
+        "start": 7.26,
+        "end": 7.84
+      },
+      {
+        "word": "بنفسه",
+        "start": 7.84,
+        "end": 8.42
+      },
+      {
+        "word": "وأن",
+        "start": 8.42,
+        "end": 8.94
+      },
+      {
+        "word": "تركز",
+        "start": 8.94,
+        "end": 9.46
+      },
+      {
+        "word": "على",
+        "start": 9.46,
+        "end": 9.62
+      },
+      {
+        "word": "الفهم",
+        "start": 9.62,
+        "end": 10.02
+      },
+      {
+        "word": "والاتكار",
+        "start": 10.02,
+        "end": 10.84
+      }
+    ]
+  },
+  "scene4": {
+    "audio_path": "D:\\motion_graphics_reels\\projects\\antigravity_students_reel\\audio\\scene4.wav",
+    "audio_duration": 6.864014,
+    "scene_duration": 7.31,
+    "words": [
+      {
+        "word": "أحفظ",
+        "start": 0.0,
+        "end": 0.56
+      },
+      {
+        "word": "المقطع",
+        "start": 0.56,
+        "end": 1.02
+      },
+      {
+        "word": "عشين",
+        "start": 1.02,
+        "end": 1.48
+      },
+      {
+        "word": "ترجع",
+        "start": 1.48,
+        "end": 1.94
+      },
+      {
+        "word": "له",
+        "start": 1.94,
+        "end": 2.16
+      },
+      {
+        "word": "في",
+        "start": 2.16,
+        "end": 2.36
+      },
+      {
+        "word": "مشروع",
+        "start": 2.36,
+        "end": 2.8
+      },
+      {
+        "word": "كالجي،",
+        "start": 2.8,
+        "end": 3.68
+      },
+      {
+        "word": "وشاركه",
+        "start": 3.68,
+        "end": 4.52
+      },
+      {
+        "word": "مع",
+        "start": 4.52,
+        "end": 4.72
+      },
+      {
+        "word": "زملائك",
+        "start": 4.72,
+        "end": 5.36
+      },
+      {
+        "word": "في",
+        "start": 5.36,
+        "end": 5.54
+      },
+      {
+        "word": "الجامعة.",
+        "start": 5.54,
+        "end": 5.98
+      }
+    ]
+  }
+}

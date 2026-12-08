@@ -1,0 +1,16 @@
+﻿__pycache__/
+*.pyc
+.vscode/
+node_modules/
+remotion_studio/node_modules/
+remotion_studio/.remotion/
+media_library/
+reference_reels/
+output/
+backups/
+audio_quality_tests/
+*.mp4
+*.mov
+*.wav
+*.rar
+*.zip

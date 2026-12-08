@@ -1,0 +1,43 @@
+{
+  "project_name": "odoo19_fine_grained_reactivity",
+  "title": "سرعة البرق في Odoo 19: Fine-Grained Reactivity في OWL 3",
+  "category": "Odoo Architecture & Performance",
+  "template": "cyber_copper",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "audio_input_target": "D:\\motion_graphics_reels\\projects\\odoo19_fine_grained_reactivity\\voice_recording.wav",
+  "scenes": [
+    {
+      "id": 1,
+      "name": "Hook",
+      "duration_est": 8.0,
+      "graphic": "designs/scene1_vdom_vs_owl3.png",
+      "sfx": ["sfx/whoosh.wav", "sfx/ding.wav"],
+      "text": "لو فتحت لوحة تحكم فيها 50 ألف حركة في Odoo 18 ولقيت الشاشة بتشنج والـ FPS نزل للصفر.. في Odoo 19 كل ده اتنسى! والسر مش في السيرفر، السر في كذبة اسمها Virtual DOM!"
+    },
+    {
+      "id": 2,
+      "name": "Code Deep-Dive",
+      "duration_est": 14.0,
+      "graphic": "designs/scene2_code_signals.png",
+      "sfx": ["sfx/click.wav", "sfx/pop.wav"],
+      "text": "في OWL 2 القديم، أي تحديث في الـ State كان بيخلي المكون يلف على شجرة الـ DOM كاملة يقارن ويحدث. في Odoo 19 مع OWL 3، أودو اعتمدت Fine-Grained Reactivity بالـ Signals! التعديل ما بقاش يعيد بناء الشاشة.. بل بيستهدف الـ Text Node الوحيد اللي اتغير في أجزاء من الملي ثانية!"
+    },
+    {
+      "id": 3,
+      "name": "Architectural Insight",
+      "duration_est": 12.0,
+      "graphic": "designs/scene3_architectural_pillars.png",
+      "sfx": ["sfx/whoosh.wav"],
+      "text": "الدرس المعماري هنا؟ لما تبني Custom Views أو POS Widgets للنسخ الجديدة، بطل تعمل Over-componentizing أو تعتمد على Deep Props. استخدم الـ Reactive Primitives مباشرة، واستمتع بـ Zero Virtual DOM Overhead وبطارية أجهزتك هتفضل باردة مهما ضخمت البيانات!"
+    },
+    {
+      "id": 4,
+      "name": "CTA",
+      "duration_est": 8.0,
+      "graphic": "designs/scene4_cta_profile.png",
+      "sfx": ["sfx/ding.wav"],
+      "text": "المستقبل في Odoo 19 و 20 مبني على الكفاءة القصوى والأداء العالي. احفظ الريل ده عندك كمرجع، وشيره لزميلك الـ Odoo Developer اللي لسه متورط في أداء الواجهات!"
+    }
+  ]
+}

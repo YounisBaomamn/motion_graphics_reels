@@ -1,0 +1,11 @@
+{
+  "voice_name": "younis_studio_v3",
+  "voice_id": "vp0Jsai4vb2T6zvx9WMT",
+  "source_samples": [
+    "younis_isolated_01_studio.mp3",
+    "younis_isolated_02_studio.mp3"
+  ],
+  "pilot_tts_file": "D:\\motion_graphics_reels\\assets\\voice_samples_v3\\pilot_odoo_v3_raw.mp3",
+  "pilot_duration_s": 20.43,
+  "script": "لو شركتك ما زالت مشتتة بين إكسل وبرامج محاسبة قديمة، أنت تخسر وقت وفلوس كل يوم بدون ما تدري. مع نظام واحد متكامل زي أودو، المبيعات والمحاسبة والمخزون تشتغل تلقائياً في ثانية واحدة. اكتب أودو في التعليقات، وأرسل لك الخطة مجاناً!"
+}

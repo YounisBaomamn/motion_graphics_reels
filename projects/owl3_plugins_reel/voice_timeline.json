@@ -1,0 +1,46 @@
+{
+  "total_duration": 30.249,
+  "scenes": [
+    {
+      "id": "sc1_hook",
+      "text": "في أودو عشرين، ميزة كنا نعتمد عليها في كل كومبوننت انحذفت بالكامل.",
+      "start_sec": 0.0,
+      "speech_dur": 4.876,
+      "total_dur": 5.626,
+      "end_sec": 5.626
+    },
+    {
+      "id": "sc2_removed",
+      "text": "في OWL 3، خلاص ما عاد فيه this.env ولا useSubEnv.",
+      "start_sec": 5.626,
+      "speech_dur": 3.437,
+      "total_dur": 4.187,
+      "end_sec": 9.813
+    },
+    {
+      "id": "sc3_plugins",
+      "text": "البديل الجديد؟ معمارية مبنية بالكامل على الـ Plugins.",
+      "start_sec": 9.813,
+      "speech_dur": 3.622,
+      "total_dur": 4.372,
+      "end_sec": 14.185
+    },
+    {
+      "id": "sc4_code",
+      "text": "بدل useSubEnv صرنا نستخدم providePlugins، وبدل useEnv صار الوصول مباشر عبر usePlugin.",
+      "start_sec": 14.185,
+      "speech_dur": 6.13,
+      "total_dur": 6.88,
+      "end_sec": 21.065
+    },
+    {
+      "id": "sc5_cta",
+      "text": "النتيجة: كود أنظف، اعتماديات أوضح، و Type-Safety أعلى في مشاريع أودو الكبيرة. احفظ المقطع وشاركه مع فريقك.",
+      "start_sec": 21.065,
+      "speech_dur": 8.684,
+      "total_dur": 9.184,
+      "end_sec": 30.249
+    }
+  ],
+  "mastered_wav": "D:\\motion_graphics_reels\\projects\\owl3_plugins_reel\\owl3_voice_mastered.wav"
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "word": "تخيل",
+    "start": 0.0,
+    "end": 0.488,
+    "section": "p_1"
+  },
+  {
+    "word": "تدير",
+    "start": 0.662,
+    "end": 1.033,
+    "section": "p_1"
+  },
+  {
+    "word": "مبيعاتك",
+    "start": 1.091,
+    "end": 1.753,
+    "section": "p_1"
+  },
+  {
+    "word": "ومخزونك",
+    "start": 1.927,
+    "end": 2.67,
+    "section": "p_1"
+  },
+  {
+    "word": "ومحاسبتك",
+    "start": 2.752,
+    "end": 3.529,
+    "section": "p_1"
+  },
+  {
+    "word": "من",
+    "start": 3.611,
+    "end": 3.692,
+    "section": "p_1"
+  },
+  {
+    "word": "خمس",
+    "start": 3.762,
+    "end": 3.994,
+    "section": "p_1"
+  },
+  {
+    "word": "برامج",
+    "start": 4.063,
+    "end": 4.423,
+    "section": "p_1"
+  },
+  {
+    "word": "منفصلة",
+    "start": 4.505,
+    "end": 5.248,
+    "section": "p_1"
+  },
+  {
+    "word": "نظام",
+    "start": 5.898,
+    "end": 6.281,
+    "section": "p_2"
+  },
+  {
+    "word": "Odoo",
+    "start": 6.351,
+    "end": 6.734,
+    "section": "p_2"
+  },
+  {
+    "word": "يجمع",
+    "start": 6.85,
+    "end": 7.21,
+    "section": "p_2"
+  },
+  {
+    "word": "لك",
+    "start": 7.28,
+    "end": 7.465,
+    "section": "p_2"
+  },
+  {
+    "word": "كل",
+    "start": 7.5,
+    "end": 7.686,
+    "section": "p_2"
+  },
+  {
+    "word": "هذا",
+    "start": 7.756,
+    "end": 8.092,
+    "section": "p_2"
+  },
+  {
+    "word": "في",
+    "start": 8.208,
+    "end": 8.324,
+    "section": "p_2"
+  },
+  {
+    "word": "مكان",
+    "start": 8.394,
+    "end": 8.835,
+    "section": "p_2"
+  },
+  {
+    "word": "واحد",
+    "start": 8.928,
+    "end": 9.427,
+    "section": "p_2"
+  },
+  {
+    "word": "وبضغطة",
+    "start": 9.52,
+    "end": 10.078,
+    "section": "p_2"
+  },
+  {
+    "word": "زر",
+    "start": 10.194,
+    "end": 10.588,
+    "section": "p_2"
+  },
+  {
+    "word": "أول",
+    "start": 11.238,
+    "end": 11.575,
+    "section": "p_3"
+  },
+  {
+    "word": "ما",
+    "start": 11.621,
+    "end": 11.679,
+    "section": "p_3"
+  },
+  {
+    "word": "تعتمد",
+    "start": 11.737,
+    "end": 12.178,
+    "section": "p_3"
+  },
+  {
+    "word": "عرض",
+    "start": 12.26,
+    "end": 12.503,
+    "section": "p_3"
+  },
+  {
+    "word": "السعر",
+    "start": 12.562,
+    "end": 13.096,
+    "section": "p_3"
+  },
+  {
+    "word": "الفاتورة",
+    "start": 13.212,
+    "end": 13.932,
+    "section": "p_3"
+  },
+  {
+    "word": "وأمر",
+    "start": 14.048,
+    "end": 14.442,
+    "section": "p_3"
+  },
+  {
+    "word": "التسليم",
+    "start": 14.477,
+    "end": 15.034,
+    "section": "p_3"
+  },
+  {
+    "word": "يجهزون",
+    "start": 15.116,
+    "end": 15.789,
+    "section": "p_3"
+  },
+  {
+    "word": "تلقائياً",
+    "start": 15.87,
+    "end": 16.718,
+    "section": "p_3"
+  },
+  {
+    "word": "وتقاريرك",
+    "start": 17.368,
+    "end": 18.181,
+    "section": "p_4"
+  },
+  {
+    "word": "اللحظية",
+    "start": 18.239,
+    "end": 18.877,
+    "section": "p_4"
+  },
+  {
+    "word": "توصلك",
+    "start": 18.993,
+    "end": 19.539,
+    "section": "p_4"
+  },
+  {
+    "word": "على",
+    "start": 19.62,
+    "end": 19.725,
+    "section": "p_4"
+  },
+  {
+    "word": "جوالك",
+    "start": 19.806,
+    "end": 20.305,
+    "section": "p_4"
+  },
+  {
+    "word": "أول",
+    "start": 20.398,
+    "end": 20.781,
+    "section": "p_4"
+  },
+  {
+    "word": "بأول",
+    "start": 20.863,
+    "end": 21.443,
+    "section": "p_4"
+  },
+  {
+    "word": "بدون",
+    "start": 21.501,
+    "end": 21.838,
+    "section": "p_4"
+  },
+  {
+    "word": "أي",
+    "start": 21.884,
+    "end": 22.047,
+    "section": "p_4"
+  },
+  {
+    "word": "تدخل",
+    "start": 22.116,
+    "end": 22.558,
+    "section": "p_4"
+  },
+  {
+    "word": "يدوي",
+    "start": 22.604,
+    "end": 23.08,
+    "section": "p_4"
+  },
+  {
+    "word": "بدل",
+    "start": 23.73,
+    "end": 24.02,
+    "section": "p_5"
+  },
+  {
+    "word": "ما",
+    "start": 24.055,
+    "end": 24.125,
+    "section": "p_5"
+  },
+  {
+    "word": "تضيع",
+    "start": 24.148,
+    "end": 24.45,
+    "section": "p_5"
+  },
+  {
+    "word": "ساعات",
+    "start": 24.519,
+    "end": 24.856,
+    "section": "p_5"
+  },
+  {
+    "word": "في",
+    "start": 24.926,
+    "end": 24.972,
+    "section": "p_5"
+  },
+  {
+    "word": "الإكسل",
+    "start": 25.007,
+    "end": 25.495,
+    "section": "p_5"
+  },
+  {
+    "word": "ركز",
+    "start": 25.622,
+    "end": 25.959,
+    "section": "p_5"
+  },
+  {
+    "word": "على",
+    "start": 26.04,
+    "end": 26.145,
+    "section": "p_5"
+  },
+  {
+    "word": "نمو",
+    "start": 26.191,
+    "end": 26.458,
+    "section": "p_5"
+  },
+  {
+    "word": "تجارتك",
+    "start": 26.528,
+    "end": 27.167,
+    "section": "p_5"
+  },
+  {
+    "word": "احفظ",
+    "start": 27.817,
+    "end": 28.189,
+    "section": "p_6"
+  },
+  {
+    "word": "الريل",
+    "start": 28.235,
+    "end": 28.572,
+    "section": "p_6"
+  },
+  {
+    "word": "وتابعني",
+    "start": 28.688,
+    "end": 29.419,
+    "section": "p_6"
+  },
+  {
+    "word": "لأن",
+    "start": 29.466,
+    "end": 29.686,
+    "section": "p_6"
+  },
+  {
+    "word": "الجاي",
+    "start": 29.721,
+    "end": 30.058,
+    "section": "p_6"
+  },
+  {
+    "word": "أقوى",
+    "start": 30.127,
+    "end": 30.569,
+    "section": "p_6"
+  },
+  {
+    "word": "في",
+    "start": 30.627,
+    "end": 30.766,
+    "section": "p_6"
+  },
+  {
+    "word": "أتمتة",
+    "start": 30.824,
+    "end": 31.439,
+    "section": "p_6"
+  },
+  {
+    "word": "الأعمال",
+    "start": 31.521,
+    "end": 32.275,
+    "section": "p_6"
+  }
+]

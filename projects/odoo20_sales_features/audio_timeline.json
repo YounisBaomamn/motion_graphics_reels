@@ -1,0 +1,49 @@
+{
+  "timeline": [
+    {
+      "index": 0,
+      "source": "D:\\motion_graphics_reels\\projects\\odoo20_sales_features\\audio\\p_1.wav",
+      "start_s": 0.0,
+      "end_s": 7.291,
+      "duration_s": 7.291
+    },
+    {
+      "index": 1,
+      "source": "D:\\motion_graphics_reels\\projects\\odoo20_sales_features\\audio\\p_2.wav",
+      "start_s": 7.941,
+      "end_s": 16.672,
+      "duration_s": 8.731
+    },
+    {
+      "index": 2,
+      "source": "D:\\motion_graphics_reels\\projects\\odoo20_sales_features\\audio\\p_3.wav",
+      "start_s": 17.322,
+      "end_s": 25.356,
+      "duration_s": 8.034
+    },
+    {
+      "index": 3,
+      "source": "D:\\motion_graphics_reels\\projects\\odoo20_sales_features\\audio\\p_4.wav",
+      "start_s": 26.006,
+      "end_s": 34.922,
+      "duration_s": 8.916
+    },
+    {
+      "index": 4,
+      "source": "D:\\motion_graphics_reels\\projects\\odoo20_sales_features\\audio\\p_5.wav",
+      "start_s": 35.572,
+      "end_s": 46.068,
+      "duration_s": 10.495
+    },
+    {
+      "index": 5,
+      "source": "D:\\motion_graphics_reels\\projects\\odoo20_sales_features\\audio\\p_6.wav",
+      "start_s": 46.718,
+      "end_s": 53.173,
+      "duration_s": 6.455
+    }
+  ],
+  "total_duration_s": 53.172902,
+  "master_wav": "D:\\motion_graphics_reels\\projects\\odoo20_sales_features\\audio\\odoo20_sales_master.wav",
+  "voice_wav": "D:\\motion_graphics_reels\\projects\\odoo20_sales_features\\audio\\odoo20_sales_master_voice_processed.wav"
+}

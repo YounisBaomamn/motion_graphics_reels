@@ -1,0 +1,33 @@
+{
+  "total_duration": 73.33,
+  "scenes": [
+    {
+      "scene_id": 1,
+      "start": 0.0,
+      "end": 16.35,
+      "duration": 16.35,
+      "file": "D:\\motion_graphics_reels\\projects\\odoo19_fine_grained_reactivity\\audio_processed\\clean_scene_1.wav"
+    },
+    {
+      "scene_id": 2,
+      "start": 16.35,
+      "end": 40.23,
+      "duration": 23.88,
+      "file": "D:\\motion_graphics_reels\\projects\\odoo19_fine_grained_reactivity\\audio_processed\\clean_scene_2.wav"
+    },
+    {
+      "scene_id": 3,
+      "start": 40.23,
+      "end": 60.58,
+      "duration": 20.35,
+      "file": "D:\\motion_graphics_reels\\projects\\odoo19_fine_grained_reactivity\\audio_processed\\clean_scene_3.wav"
+    },
+    {
+      "scene_id": 4,
+      "start": 60.58,
+      "end": 73.33,
+      "duration": 12.75,
+      "file": "D:\\motion_graphics_reels\\projects\\odoo19_fine_grained_reactivity\\audio_processed\\clean_scene_4.wav"
+    }
+  ]
+}

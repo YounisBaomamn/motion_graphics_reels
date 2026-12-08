@@ -1,0 +1,59 @@
+{
+  "overlays": {
+    "arrow_elements": {
+      "name": "arrow_elements",
+      "category": "arrow",
+      "source": "G6PH9DWgj1s",
+      "frames_dir": "D:\\motion_graphics_reels\\assets\\overlays\\keyed\\arrow_elements",
+      "thumb_path": "D:\\motion_graphics_reels\\assets\\overlays\\thumbs\\arrow_elements.png",
+      "width": 1080,
+      "height": 608,
+      "fps": 30.0,
+      "duration": 5.0
+    },
+    "sparkle_burst": {
+      "name": "sparkle_burst",
+      "category": "sparkle",
+      "source": "JObzxgZFwAU",
+      "frames_dir": "D:\\motion_graphics_reels\\assets\\overlays\\keyed\\sparkle_burst",
+      "thumb_path": "D:\\motion_graphics_reels\\assets\\overlays\\thumbs\\sparkle_burst.png",
+      "width": 1080,
+      "height": 608,
+      "fps": 29.97,
+      "duration": 4.97
+    },
+    "y2k_elements": {
+      "name": "y2k_elements",
+      "category": "y2k",
+      "source": "kF7lcf1cUZ0",
+      "frames_dir": "D:\\motion_graphics_reels\\assets\\overlays\\keyed\\y2k_elements",
+      "thumb_path": "D:\\motion_graphics_reels\\assets\\overlays\\thumbs\\y2k_elements.png",
+      "width": 1080,
+      "height": 608,
+      "fps": 30.0,
+      "duration": 5.0
+    },
+    "viewfinder_hud": {
+      "name": "viewfinder_hud",
+      "category": "hud",
+      "source": "wa6pncaFBzY",
+      "frames_dir": "D:\\motion_graphics_reels\\assets\\overlays\\keyed\\viewfinder_hud",
+      "thumb_path": "D:\\motion_graphics_reels\\assets\\overlays\\thumbs\\viewfinder_hud.png",
+      "width": 1080,
+      "height": 1918,
+      "fps": 30.0,
+      "duration": 5.0
+    },
+    "cta_button_anim": {
+      "name": "cta_button_anim",
+      "category": "button",
+      "source": "x4lHAOD9GAk",
+      "frames_dir": "D:\\motion_graphics_reels\\assets\\overlays\\keyed\\cta_button_anim",
+      "thumb_path": "D:\\motion_graphics_reels\\assets\\overlays\\thumbs\\cta_button_anim.png",
+      "width": 1080,
+      "height": 608,
+      "fps": 29.97,
+      "duration": 4.97
+    }
+  }
+}

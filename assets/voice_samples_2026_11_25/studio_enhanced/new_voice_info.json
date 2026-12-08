@@ -1,0 +1,13 @@
+{
+  "new_voice_id": "S3DBztgoWZe9kEGifsgg",
+  "voice_name": "younis_studio_v2",
+  "source_clips": [
+    "03_9_41_14_studio.mp3",
+    "06_9_43_11_studio.mp3",
+    "01_9_41_10_studio.mp3",
+    "04_9_41_17_studio.mp3"
+  ],
+  "test_clip": "D:\\motion_graphics_reels\\audio_quality_tests\\voice_tuning\\younis_studio_v2_test.mp3",
+  "test_duration_s": 4.923,
+  "test_characters_consumed": 67
+}

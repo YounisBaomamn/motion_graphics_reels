@@ -1,0 +1,37 @@
+[
+  {
+    "id": "s1_hook",
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_owl3_env_to_plugins\\voice_deliberate\\s1_hook.wav",
+    "duration": 10.541859,
+    "start_time": 0.0,
+    "end_time": 10.541859
+  },
+  {
+    "id": "s2_problem",
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_owl3_env_to_plugins\\voice_deliberate\\s2_problem.wav",
+    "duration": 10.727619,
+    "start_time": 11.841859000000001,
+    "end_time": 22.569478000000004
+  },
+  {
+    "id": "s3_plugins",
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_owl3_env_to_plugins\\voice_deliberate\\s3_plugins.wav",
+    "duration": 4.96907,
+    "start_time": 23.869478,
+    "end_time": 28.838548000000003
+  },
+  {
+    "id": "s4_action",
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_owl3_env_to_plugins\\voice_deliberate\\s4_action.wav",
+    "duration": 7.012426,
+    "start_time": 30.138548,
+    "end_time": 37.150974
+  },
+  {
+    "id": "s5_cta",
+    "wav": "D:\\motion_graphics_reels\\projects\\odoo20_owl3_env_to_plugins\\voice_deliberate\\s5_cta.wav",
+    "duration": 5.526349,
+    "start_time": 38.450974,
+    "end_time": 43.977323
+  }
+]

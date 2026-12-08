@@ -1,0 +1,4 @@
+file 'D:/motion_graphics_reels/projects/card_engine_temp/scene_0.wav'
+file 'D:/motion_graphics_reels/projects/card_engine_temp/scene_1.wav'
+file 'D:/motion_graphics_reels/projects/card_engine_temp/scene_2.wav'
+file 'D:/motion_graphics_reels/projects/card_engine_temp/scene_3.wav'
