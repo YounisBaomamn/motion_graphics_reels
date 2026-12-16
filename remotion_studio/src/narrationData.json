@@ -1,0 +1,256 @@
+{
+  "audioFile": "audio/narration.wav",
+  "durationSeconds": 20.434,
+  "beats": [
+    {
+      "startMs": 0,
+      "endMs": 2000,
+      "words": [
+        {
+          "text": "لو",
+          "startMs": 0,
+          "endMs": 260
+        },
+        {
+          "text": "شركتك",
+          "startMs": 260,
+          "endMs": 900
+        },
+        {
+          "text": "ما زالت",
+          "startMs": 900,
+          "endMs": 1360
+        },
+        {
+          "text": "مشتتة",
+          "startMs": 1360,
+          "endMs": 2000
+        }
+      ]
+    },
+    {
+      "startMs": 2000,
+      "endMs": 4060,
+      "words": [
+        {
+          "text": "بين",
+          "startMs": 2000,
+          "endMs": 2200
+        },
+        {
+          "text": "إكسل",
+          "startMs": 2200,
+          "endMs": 2740
+        },
+        {
+          "text": "وبرامج",
+          "startMs": 2740,
+          "endMs": 3500
+        },
+        {
+          "text": "محاسبة",
+          "startMs": 3500,
+          "endMs": 4060
+        }
+      ]
+    },
+    {
+      "startMs": 4060,
+      "endMs": 5880,
+      "words": [
+        {
+          "text": "قديمة",
+          "startMs": 4060,
+          "endMs": 4640
+        },
+        {
+          "text": "أنت",
+          "startMs": 4640,
+          "endMs": 5080
+        },
+        {
+          "text": "تخسر",
+          "startMs": 5080,
+          "endMs": 5580
+        },
+        {
+          "text": "وقت",
+          "startMs": 5580,
+          "endMs": 5880
+        }
+      ]
+    },
+    {
+      "startMs": 5880,
+      "endMs": 7860,
+      "words": [
+        {
+          "text": "وفلوس",
+          "startMs": 5880,
+          "endMs": 6560
+        },
+        {
+          "text": "كل",
+          "startMs": 6560,
+          "endMs": 6840
+        },
+        {
+          "text": "يوم",
+          "startMs": 6840,
+          "endMs": 7300
+        },
+        {
+          "text": "بدون",
+          "startMs": 7300,
+          "endMs": 7860
+        }
+      ]
+    },
+    {
+      "startMs": 7860,
+      "endMs": 10320,
+      "words": [
+        {
+          "text": "ما تدري",
+          "startMs": 7860,
+          "endMs": 8460
+        },
+        {
+          "text": "مع نظام",
+          "startMs": 8460,
+          "endMs": 9200
+        },
+        {
+          "text": "واحد",
+          "startMs": 9200,
+          "endMs": 9520
+        },
+        {
+          "text": "متكامل",
+          "startMs": 9520,
+          "endMs": 10320
+        }
+      ]
+    },
+    {
+      "startMs": 10320,
+      "endMs": 12800,
+      "words": [
+        {
+          "text": "زي",
+          "startMs": 10320,
+          "endMs": 10620
+        },
+        {
+          "text": "أودو",
+          "startMs": 10620,
+          "endMs": 11040
+        },
+        {
+          "text": "المبيعات",
+          "startMs": 11040,
+          "endMs": 11960
+        },
+        {
+          "text": "والمحاسبة",
+          "startMs": 11960,
+          "endMs": 12800
+        }
+      ]
+    },
+    {
+      "startMs": 12800,
+      "endMs": 15420,
+      "words": [
+        {
+          "text": "والمخزون",
+          "startMs": 12800,
+          "endMs": 13720
+        },
+        {
+          "text": "تشتغل",
+          "startMs": 13720,
+          "endMs": 14360
+        },
+        {
+          "text": "تلقائيا",
+          "startMs": 14360,
+          "endMs": 15120
+        },
+        {
+          "text": "في",
+          "startMs": 15120,
+          "endMs": 15420
+        }
+      ]
+    },
+    {
+      "startMs": 15420,
+      "endMs": 17100,
+      "words": [
+        {
+          "text": "ثانية",
+          "startMs": 15420,
+          "endMs": 15800
+        },
+        {
+          "text": "واحدة",
+          "startMs": 15800,
+          "endMs": 16300
+        },
+        {
+          "text": "اكتب",
+          "startMs": 16300,
+          "endMs": 16740
+        },
+        {
+          "text": "أودو",
+          "startMs": 16740,
+          "endMs": 17100
+        }
+      ]
+    },
+    {
+      "startMs": 17100,
+      "endMs": 18880,
+      "words": [
+        {
+          "text": "في",
+          "startMs": 17100,
+          "endMs": 17220
+        },
+        {
+          "text": "التعليقات",
+          "startMs": 17220,
+          "endMs": 18000
+        },
+        {
+          "text": "وأرسل",
+          "startMs": 18000,
+          "endMs": 18680
+        },
+        {
+          "text": "لك",
+          "startMs": 18680,
+          "endMs": 18880
+        }
+      ]
+    },
+    {
+      "startMs": 18880,
+      "endMs": 20300,
+      "words": [
+        {
+          "text": "الخطة",
+          "startMs": 18880,
+          "endMs": 19560
+        },
+        {
+          "text": "مجاناً",
+          "startMs": 19560,
+          "endMs": 20300
+        }
+      ]
+    }
+  ]
+}

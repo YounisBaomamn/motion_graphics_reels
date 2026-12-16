@@ -1,0 +1,261 @@
+{
+  "audioFile": "audio/demo_narration.wav",
+  "durationSeconds": 22.663,
+  "beats": [
+    {
+      "startMs": 0,
+      "endMs": 2400,
+      "words": [
+        {
+          "text": "تخيل",
+          "startMs": 0,
+          "endMs": 580
+        },
+        {
+          "text": "تختصر",
+          "startMs": 580,
+          "endMs": 1500
+        },
+        {
+          "text": "أربع",
+          "startMs": 1500,
+          "endMs": 1900
+        },
+        {
+          "text": "ساعات",
+          "startMs": 1900,
+          "endMs": 2400
+        }
+      ]
+    },
+    {
+      "startMs": 2400,
+      "endMs": 3800,
+      "words": [
+        {
+          "text": "شغل",
+          "startMs": 2400,
+          "endMs": 2760
+        },
+        {
+          "text": "يدوي",
+          "startMs": 2760,
+          "endMs": 3180
+        },
+        {
+          "text": "في",
+          "startMs": 3180,
+          "endMs": 3440
+        },
+        {
+          "text": "عشر",
+          "startMs": 3440,
+          "endMs": 3800
+        }
+      ]
+    },
+    {
+      "startMs": 3800,
+      "endMs": 5480,
+      "words": [
+        {
+          "text": "ثواني",
+          "startMs": 3800,
+          "endMs": 4520
+        },
+        {
+          "text": "بس",
+          "startMs": 4520,
+          "endMs": 4820
+        },
+        {
+          "text": "بدل",
+          "startMs": 4820,
+          "endMs": 5340
+        },
+        {
+          "text": "ما",
+          "startMs": 5340,
+          "endMs": 5480
+        }
+      ]
+    },
+    {
+      "startMs": 5480,
+      "endMs": 7840,
+      "words": [
+        {
+          "text": "تنسخ",
+          "startMs": 5480,
+          "endMs": 5960
+        },
+        {
+          "text": "البيانات",
+          "startMs": 5960,
+          "endMs": 6680
+        },
+        {
+          "text": "وتراجع",
+          "startMs": 6680,
+          "endMs": 7260
+        },
+        {
+          "text": "الفواتير",
+          "startMs": 7260,
+          "endMs": 7840
+        }
+      ]
+    },
+    {
+      "startMs": 7840,
+      "endMs": 10420,
+      "words": [
+        {
+          "text": "بنفسك",
+          "startMs": 7840,
+          "endMs": 8520
+        },
+        {
+          "text": "نظام",
+          "startMs": 8520,
+          "endMs": 9020
+        },
+        {
+          "text": "الأتمتة",
+          "startMs": 9020,
+          "endMs": 9760
+        },
+        {
+          "text": "الذكي",
+          "startMs": 9760,
+          "endMs": 10420
+        }
+      ]
+    },
+    {
+      "startMs": 10420,
+      "endMs": 13260,
+      "words": [
+        {
+          "text": "يجهز",
+          "startMs": 10420,
+          "endMs": 11000
+        },
+        {
+          "text": "الفاتورة",
+          "startMs": 11000,
+          "endMs": 11760
+        },
+        {
+          "text": "يحدث",
+          "startMs": 11760,
+          "endMs": 12460
+        },
+        {
+          "text": "المخزون",
+          "startMs": 12460,
+          "endMs": 13260
+        }
+      ]
+    },
+    {
+      "startMs": 13260,
+      "endMs": 15720,
+      "words": [
+        {
+          "text": "ويرسل",
+          "startMs": 13260,
+          "endMs": 14000
+        },
+        {
+          "text": "للعميل",
+          "startMs": 14000,
+          "endMs": 14700
+        },
+        {
+          "text": "فورا",
+          "startMs": 14700,
+          "endMs": 15200
+        },
+        {
+          "text": "وفر",
+          "startMs": 15200,
+          "endMs": 15720
+        }
+      ]
+    },
+    {
+      "startMs": 15720,
+      "endMs": 18340,
+      "words": [
+        {
+          "text": "95",
+          "startMs": 15720,
+          "endMs": 16200
+        },
+        {
+          "text": "%",
+          "startMs": 16200,
+          "endMs": 17240
+        },
+        {
+          "text": "من",
+          "startMs": 17240,
+          "endMs": 17720
+        },
+        {
+          "text": "وقتك",
+          "startMs": 17720,
+          "endMs": 18340
+        }
+      ]
+    },
+    {
+      "startMs": 18340,
+      "endMs": 20540,
+      "words": [
+        {
+          "text": "وكتب",
+          "startMs": 18340,
+          "endMs": 18860
+        },
+        {
+          "text": "أتمتة",
+          "startMs": 18860,
+          "endMs": 19500
+        },
+        {
+          "text": "في",
+          "startMs": 19500,
+          "endMs": 19660
+        },
+        {
+          "text": "التعليقات",
+          "startMs": 19660,
+          "endMs": 20540
+        }
+      ]
+    },
+    {
+      "startMs": 20540,
+      "endMs": 22380,
+      "words": [
+        {
+          "text": "عشان",
+          "startMs": 20540,
+          "endMs": 21000
+        },
+        {
+          "text": "أرسلك",
+          "startMs": 21000,
+          "endMs": 21720
+        },
+        {
+          "text": "الطريقة",
+          "startMs": 21720,
+          "endMs": 22380
+        }
+      ]
+    }
+  ]
+}

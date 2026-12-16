@@ -1,0 +1,523 @@
+{
+  "audioFile": "audio/odoo20_narration.wav",
+  "durationSeconds": 47.854,
+  "beats": [
+    {
+      "startMs": 0,
+      "endMs": 2856,
+      "words": [
+        {
+          "text": "في",
+          "startMs": 0,
+          "endMs": 221
+        },
+        {
+          "text": "أودو 20",
+          "startMs": 290,
+          "endMs": 1138
+        },
+        {
+          "text": "وإطار",
+          "startMs": 1277,
+          "endMs": 1927
+        },
+        {
+          "text": "OWL 3",
+          "startMs": 2090,
+          "endMs": 2856
+        }
+      ]
+    },
+    {
+      "startMs": 2891,
+      "endMs": 4888,
+      "words": [
+        {
+          "text": "أودو",
+          "startMs": 2891,
+          "endMs": 3332
+        },
+        {
+          "text": "حذفت",
+          "startMs": 3390,
+          "endMs": 3831
+        },
+        {
+          "text": "رسمياً",
+          "startMs": 3901,
+          "endMs": 4447
+        },
+        {
+          "text": "أهم",
+          "startMs": 4563,
+          "endMs": 4888
+        }
+      ]
+    },
+    {
+      "startMs": 4934,
+      "endMs": 6502,
+      "words": [
+        {
+          "text": "ميزة",
+          "startMs": 4934,
+          "endMs": 5306
+        },
+        {
+          "text": "كان",
+          "startMs": 5422,
+          "endMs": 5677
+        },
+        {
+          "text": "يعتمد",
+          "startMs": 5712,
+          "endMs": 6165
+        },
+        {
+          "text": "عليها",
+          "startMs": 6223,
+          "endMs": 6502
+        }
+      ]
+    },
+    {
+      "startMs": 6525,
+      "endMs": 8638,
+      "words": [
+        {
+          "text": "المطورين:",
+          "startMs": 6525,
+          "endMs": 7326
+        },
+        {
+          "text": "this.env",
+          "startMs": 7396,
+          "endMs": 8638
+        }
+      ]
+    },
+    {
+      "startMs": 9088,
+      "endMs": 10655,
+      "words": [
+        {
+          "text": "زمان",
+          "startMs": 9088,
+          "endMs": 9506
+        },
+        {
+          "text": "في",
+          "startMs": 9599,
+          "endMs": 9680
+        },
+        {
+          "text": "OWL 2",
+          "startMs": 9727,
+          "endMs": 10237
+        },
+        {
+          "text": "كنا",
+          "startMs": 10377,
+          "endMs": 10655
+        }
+      ]
+    },
+    {
+      "startMs": 10702,
+      "endMs": 14045,
+      "words": [
+        {
+          "text": "نتشارك",
+          "startMs": 10702,
+          "endMs": 11340
+        },
+        {
+          "text": "البيانات",
+          "startMs": 11456,
+          "endMs": 12199
+        },
+        {
+          "text": "بدالة",
+          "startMs": 12316,
+          "endMs": 12815
+        },
+        {
+          "text": "useSubEnv",
+          "startMs": 12908,
+          "endMs": 14045
+        }
+      ]
+    },
+    {
+      "startMs": 14208,
+      "endMs": 16751,
+      "words": [
+        {
+          "text": "ونقرأها",
+          "startMs": 14208,
+          "endMs": 15079
+        },
+        {
+          "text": "من",
+          "startMs": 15195,
+          "endMs": 15427
+        },
+        {
+          "text": "this.env",
+          "startMs": 15485,
+          "endMs": 16751
+        }
+      ]
+    },
+    {
+      "startMs": 17200,
+      "endMs": 19301,
+      "words": [
+        {
+          "text": "اليوم",
+          "startMs": 17200,
+          "endMs": 17699
+        },
+        {
+          "text": "في",
+          "startMs": 17792,
+          "endMs": 17943
+        },
+        {
+          "text": "OWL 3",
+          "startMs": 18059,
+          "endMs": 18616
+        },
+        {
+          "text": "النظام",
+          "startMs": 18779,
+          "endMs": 19301
+        }
+      ]
+    },
+    {
+      "startMs": 19394,
+      "endMs": 21031,
+      "words": [
+        {
+          "text": "تحول",
+          "startMs": 19394,
+          "endMs": 19870
+        },
+        {
+          "text": "بالكامل",
+          "startMs": 19928,
+          "endMs": 20555
+        },
+        {
+          "text": "إلى",
+          "startMs": 20671,
+          "endMs": 20904
+        },
+        {
+          "text": "الـ",
+          "startMs": 20950,
+          "endMs": 21031
+        }
+      ]
+    },
+    {
+      "startMs": 21124,
+      "endMs": 21844,
+      "words": [
+        {
+          "text": "Plugins",
+          "startMs": 21124,
+          "endMs": 21844
+        }
+      ]
+    },
+    {
+      "startMs": 22294,
+      "endMs": 25487,
+      "words": [
+        {
+          "text": "القاعدة",
+          "startMs": 22294,
+          "endMs": 22921
+        },
+        {
+          "text": "واضحة:",
+          "startMs": 22967,
+          "endMs": 23548
+        },
+        {
+          "text": "useSubEnv",
+          "startMs": 23641,
+          "endMs": 24593
+        },
+        {
+          "text": "استبدلت",
+          "startMs": 24732,
+          "endMs": 25487
+        }
+      ]
+    },
+    {
+      "startMs": 25580,
+      "endMs": 28424,
+      "words": [
+        {
+          "text": "بـ",
+          "startMs": 25580,
+          "endMs": 25823
+        },
+        {
+          "text": "providePlugins",
+          "startMs": 25858,
+          "endMs": 27217
+        },
+        {
+          "text": "والوصول",
+          "startMs": 27275,
+          "endMs": 27878
+        },
+        {
+          "text": "الصريح",
+          "startMs": 27913,
+          "endMs": 28424
+        }
+      ]
+    },
+    {
+      "startMs": 28517,
+      "endMs": 30421,
+      "words": [
+        {
+          "text": "صار",
+          "startMs": 28517,
+          "endMs": 28796
+        },
+        {
+          "text": "عبر",
+          "startMs": 28842,
+          "endMs": 29121
+        },
+        {
+          "text": "usePlugin",
+          "startMs": 29237,
+          "endMs": 30189
+        },
+        {
+          "text": "لا",
+          "startMs": 30235,
+          "endMs": 30421
+        }
+      ]
+    },
+    {
+      "startMs": 30467,
+      "endMs": 32604,
+      "words": [
+        {
+          "text": "متغيرات",
+          "startMs": 30467,
+          "endMs": 31210
+        },
+        {
+          "text": "خفية",
+          "startMs": 31292,
+          "endMs": 31803
+        },
+        {
+          "text": "بعد",
+          "startMs": 31861,
+          "endMs": 32139
+        },
+        {
+          "text": "اليوم",
+          "startMs": 32186,
+          "endMs": 32604
+        }
+      ]
+    },
+    {
+      "startMs": 33054,
+      "endMs": 34343,
+      "words": [
+        {
+          "text": "هذا",
+          "startMs": 33054,
+          "endMs": 33391
+        },
+        {
+          "text": "ما",
+          "startMs": 33449,
+          "endMs": 33542
+        },
+        {
+          "text": "هو",
+          "startMs": 33611,
+          "endMs": 33797
+        },
+        {
+          "text": "مجرد",
+          "startMs": 33913,
+          "endMs": 34343
+        }
+      ]
+    },
+    {
+      "startMs": 34389,
+      "endMs": 36061,
+      "words": [
+        {
+          "text": "تغيير",
+          "startMs": 34389,
+          "endMs": 34749
+        },
+        {
+          "text": "كود",
+          "startMs": 34830,
+          "endMs": 35213
+        },
+        {
+          "text": "هذا",
+          "startMs": 35283,
+          "endMs": 35539
+        },
+        {
+          "text": "تحول",
+          "startMs": 35585,
+          "endMs": 36061
+        }
+      ]
+    },
+    {
+      "startMs": 36142,
+      "endMs": 38104,
+      "words": [
+        {
+          "text": "جذري",
+          "startMs": 36142,
+          "endMs": 36630
+        },
+        {
+          "text": "خدمات",
+          "startMs": 36665,
+          "endMs": 37176
+        },
+        {
+          "text": "أودو",
+          "startMs": 37234,
+          "endMs": 37501
+        },
+        {
+          "text": "القديمة",
+          "startMs": 37524,
+          "endMs": 38104
+        }
+      ]
+    },
+    {
+      "startMs": 38128,
+      "endMs": 40566,
+      "words": [
+        {
+          "text": "تتحول",
+          "startMs": 38128,
+          "endMs": 38720
+        },
+        {
+          "text": "إلى",
+          "startMs": 38778,
+          "endMs": 38952
+        },
+        {
+          "text": "Global Plugins",
+          "startMs": 39045,
+          "endMs": 39985
+        },
+        {
+          "text": "ببنية",
+          "startMs": 40101,
+          "endMs": 40566
+        }
+      ]
+    },
+    {
+      "startMs": 40612,
+      "endMs": 43387,
+      "words": [
+        {
+          "text": "برمجية",
+          "startMs": 40612,
+          "endMs": 41262
+        },
+        {
+          "text": "محكمة",
+          "startMs": 41320,
+          "endMs": 42017
+        },
+        {
+          "text": "سريعة",
+          "startMs": 42133,
+          "endMs": 42713
+        },
+        {
+          "text": "وآمنة",
+          "startMs": 42760,
+          "endMs": 43387
+        }
+      ]
+    },
+    {
+      "startMs": 43468,
+      "endMs": 44107,
+      "words": [
+        {
+          "text": "تماماً",
+          "startMs": 43468,
+          "endMs": 44107
+        }
+      ]
+    },
+    {
+      "startMs": 44557,
+      "endMs": 46252,
+      "words": [
+        {
+          "text": "تابعنا",
+          "startMs": 44557,
+          "endMs": 45079
+        },
+        {
+          "text": "لمعرفة",
+          "startMs": 45126,
+          "endMs": 45625
+        },
+        {
+          "text": "المزيد",
+          "startMs": 45660,
+          "endMs": 46066
+        },
+        {
+          "text": "عن",
+          "startMs": 46113,
+          "endMs": 46252
+        }
+      ]
+    },
+    {
+      "startMs": 46310,
+      "endMs": 47854,
+      "words": [
+        {
+          "text": "أودو",
+          "startMs": 46310,
+          "endMs": 46670
+        },
+        {
+          "text": "ومميزاتها",
+          "startMs": 46728,
+          "endMs": 47854
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,968 @@
+{
+  "audioFile": "audio/odoo19_reactivity_narration.wav",
+  "durationSeconds": 73.744,
+  "beats": [
+    {
+      "startMs": 0,
+      "endMs": 1120,
+      "words": [
+        {
+          "text": "لو",
+          "startMs": 0,
+          "endMs": 180
+        },
+        {
+          "text": "فتحت",
+          "startMs": 180,
+          "endMs": 540
+        },
+        {
+          "text": "شاشة",
+          "startMs": 540,
+          "endMs": 960
+        },
+        {
+          "text": "في",
+          "startMs": 960,
+          "endMs": 1120
+        }
+      ]
+    },
+    {
+      "startMs": 1120,
+      "endMs": 3160,
+      "words": [
+        {
+          "text": "ODE",
+          "startMs": 1120,
+          "endMs": 1400
+        },
+        {
+          "text": "810",
+          "startMs": 1400,
+          "endMs": 2120
+        },
+        {
+          "text": "فيها",
+          "startMs": 2120,
+          "endMs": 2720
+        },
+        {
+          "text": "50",
+          "startMs": 2720,
+          "endMs": 3160
+        }
+      ]
+    },
+    {
+      "startMs": 3160,
+      "endMs": 5320,
+      "words": [
+        {
+          "text": ".000",
+          "startMs": 3160,
+          "endMs": 3740
+        },
+        {
+          "text": "حركة",
+          "startMs": 3740,
+          "endMs": 4460
+        },
+        {
+          "text": "وشفت",
+          "startMs": 4460,
+          "endMs": 4920
+        },
+        {
+          "text": "الشاشة",
+          "startMs": 4920,
+          "endMs": 5320
+        }
+      ]
+    },
+    {
+      "startMs": 5320,
+      "endMs": 7500,
+      "words": [
+        {
+          "text": "بتعليج",
+          "startMs": 5320,
+          "endMs": 5960
+        },
+        {
+          "text": "والفرمات",
+          "startMs": 5960,
+          "endMs": 6520
+        },
+        {
+          "text": "نزرت",
+          "startMs": 6520,
+          "endMs": 6880
+        },
+        {
+          "text": "للأرض",
+          "startMs": 6880,
+          "endMs": 7500
+        }
+      ]
+    },
+    {
+      "startMs": 7500,
+      "endMs": 9440,
+      "words": [
+        {
+          "text": "في",
+          "startMs": 7500,
+          "endMs": 8000
+        },
+        {
+          "text": "ODE",
+          "startMs": 8000,
+          "endMs": 8280
+        },
+        {
+          "text": "710",
+          "startMs": 8280,
+          "endMs": 9040
+        },
+        {
+          "text": "كل",
+          "startMs": 9040,
+          "endMs": 9440
+        }
+      ]
+    },
+    {
+      "startMs": 9440,
+      "endMs": 11460,
+      "words": [
+        {
+          "text": "هذا",
+          "startMs": 9440,
+          "endMs": 9800
+        },
+        {
+          "text": "انتهى",
+          "startMs": 9800,
+          "endMs": 10460
+        },
+        {
+          "text": "والسر",
+          "startMs": 10460,
+          "endMs": 11220
+        },
+        {
+          "text": "مش",
+          "startMs": 11220,
+          "endMs": 11460
+        }
+      ]
+    },
+    {
+      "startMs": 11460,
+      "endMs": 13060,
+      "words": [
+        {
+          "text": "في",
+          "startMs": 11460,
+          "endMs": 11660
+        },
+        {
+          "text": "السعر",
+          "startMs": 11660,
+          "endMs": 12000
+        },
+        {
+          "text": "السر",
+          "startMs": 12000,
+          "endMs": 12900
+        },
+        {
+          "text": "في",
+          "startMs": 12900,
+          "endMs": 13060
+        }
+      ]
+    },
+    {
+      "startMs": 13060,
+      "endMs": 15260,
+      "words": [
+        {
+          "text": "كثبا",
+          "startMs": 13060,
+          "endMs": 13760
+        },
+        {
+          "text": "اسمها",
+          "startMs": 13760,
+          "endMs": 14200
+        },
+        {
+          "text": "البرج",
+          "startMs": 14200,
+          "endMs": 14660
+        },
+        {
+          "text": "والدوم",
+          "startMs": 14660,
+          "endMs": 15260
+        }
+      ]
+    },
+    {
+      "startMs": 15260,
+      "endMs": 17920,
+      "words": [
+        {
+          "text": "في",
+          "startMs": 15260,
+          "endMs": 15560
+        },
+        {
+          "text": "ODE",
+          "startMs": 15560,
+          "endMs": 16260
+        },
+        {
+          "text": "2",
+          "startMs": 16260,
+          "endMs": 16920
+        },
+        {
+          "text": "القديم",
+          "startMs": 16920,
+          "endMs": 17920
+        }
+      ]
+    },
+    {
+      "startMs": 17920,
+      "endMs": 19480,
+      "words": [
+        {
+          "text": "أي",
+          "startMs": 17920,
+          "endMs": 18440
+        },
+        {
+          "text": "تعديل",
+          "startMs": 18440,
+          "endMs": 18900
+        },
+        {
+          "text": "بصيد",
+          "startMs": 18900,
+          "endMs": 19280
+        },
+        {
+          "text": "في",
+          "startMs": 19280,
+          "endMs": 19480
+        }
+      ]
+    },
+    {
+      "startMs": 19480,
+      "endMs": 21180,
+      "words": [
+        {
+          "text": "الستيت",
+          "startMs": 19480,
+          "endMs": 19960
+        },
+        {
+          "text": "كان",
+          "startMs": 19960,
+          "endMs": 20420
+        },
+        {
+          "text": "يخل",
+          "startMs": 20420,
+          "endMs": 20720
+        },
+        {
+          "text": "النظام",
+          "startMs": 20720,
+          "endMs": 21180
+        }
+      ]
+    },
+    {
+      "startMs": 21180,
+      "endMs": 22680,
+      "words": [
+        {
+          "text": "يلف",
+          "startMs": 21180,
+          "endMs": 21460
+        },
+        {
+          "text": "على",
+          "startMs": 21460,
+          "endMs": 21660
+        },
+        {
+          "text": "شجرة",
+          "startMs": 21660,
+          "endMs": 22060
+        },
+        {
+          "text": "DOM",
+          "startMs": 22060,
+          "endMs": 22680
+        }
+      ]
+    },
+    {
+      "startMs": 22680,
+      "endMs": 25940,
+      "words": [
+        {
+          "text": "كاملة",
+          "startMs": 22680,
+          "endMs": 23400
+        },
+        {
+          "text": "يقارن",
+          "startMs": 23400,
+          "endMs": 24340
+        },
+        {
+          "text": "ويحدث",
+          "startMs": 24340,
+          "endMs": 25200
+        },
+        {
+          "text": "لكن",
+          "startMs": 25200,
+          "endMs": 25940
+        }
+      ]
+    },
+    {
+      "startMs": 25940,
+      "endMs": 27520,
+      "words": [
+        {
+          "text": "في",
+          "startMs": 25940,
+          "endMs": 26120
+        },
+        {
+          "text": "ODE",
+          "startMs": 26120,
+          "endMs": 26420
+        },
+        {
+          "text": "710",
+          "startMs": 26420,
+          "endMs": 27280
+        },
+        {
+          "text": "مع",
+          "startMs": 27280,
+          "endMs": 27520
+        }
+      ]
+    },
+    {
+      "startMs": 27520,
+      "endMs": 30100,
+      "words": [
+        {
+          "text": "ODE",
+          "startMs": 27520,
+          "endMs": 28120
+        },
+        {
+          "text": "3",
+          "startMs": 28120,
+          "endMs": 28660
+        },
+        {
+          "text": "أودو",
+          "startMs": 28660,
+          "endMs": 29680
+        },
+        {
+          "text": "عتمدة",
+          "startMs": 29680,
+          "endMs": 30100
+        }
+      ]
+    },
+    {
+      "startMs": 30100,
+      "endMs": 33640,
+      "words": [
+        {
+          "text": "الفينجرين",
+          "startMs": 30100,
+          "endMs": 30980
+        },
+        {
+          "text": "رئيكتبتي",
+          "startMs": 30980,
+          "endMs": 31740
+        },
+        {
+          "text": "بسيجنلز",
+          "startMs": 31740,
+          "endMs": 32620
+        },
+        {
+          "text": "التعديل",
+          "startMs": 32620,
+          "endMs": 33640
+        }
+      ]
+    },
+    {
+      "startMs": 33640,
+      "endMs": 34820,
+      "words": [
+        {
+          "text": "مع",
+          "startMs": 33640,
+          "endMs": 33920
+        },
+        {
+          "text": "دي",
+          "startMs": 33920,
+          "endMs": 34280
+        },
+        {
+          "text": "بن",
+          "startMs": 34280,
+          "endMs": 34440
+        },
+        {
+          "text": "الشاشة",
+          "startMs": 34440,
+          "endMs": 34820
+        }
+      ]
+    },
+    {
+      "startMs": 34820,
+      "endMs": 36580,
+      "words": [
+        {
+          "text": "من",
+          "startMs": 34820,
+          "endMs": 34940
+        },
+        {
+          "text": "جديد",
+          "startMs": 34940,
+          "endMs": 35440
+        },
+        {
+          "text": "يروح",
+          "startMs": 35440,
+          "endMs": 36000
+        },
+        {
+          "text": "طوالي",
+          "startMs": 36000,
+          "endMs": 36580
+        }
+      ]
+    },
+    {
+      "startMs": 36580,
+      "endMs": 38540,
+      "words": [
+        {
+          "text": "للتكسنود",
+          "startMs": 36580,
+          "endMs": 37320
+        },
+        {
+          "text": "التي",
+          "startMs": 37320,
+          "endMs": 37640
+        },
+        {
+          "text": "تغيير",
+          "startMs": 37640,
+          "endMs": 38120
+        },
+        {
+          "text": "بس",
+          "startMs": 38120,
+          "endMs": 38540
+        }
+      ]
+    },
+    {
+      "startMs": 38540,
+      "endMs": 40780,
+      "words": [
+        {
+          "text": "في",
+          "startMs": 38540,
+          "endMs": 39000
+        },
+        {
+          "text": "أجزاء",
+          "startMs": 39000,
+          "endMs": 39520
+        },
+        {
+          "text": "من",
+          "startMs": 39520,
+          "endMs": 39720
+        },
+        {
+          "text": "المليثانيا",
+          "startMs": 39720,
+          "endMs": 40780
+        }
+      ]
+    },
+    {
+      "startMs": 40780,
+      "endMs": 43040,
+      "words": [
+        {
+          "text": "والدرس",
+          "startMs": 40780,
+          "endMs": 41420
+        },
+        {
+          "text": "المعماري",
+          "startMs": 41420,
+          "endMs": 42020
+        },
+        {
+          "text": "هنا",
+          "startMs": 42020,
+          "endMs": 42280
+        },
+        {
+          "text": "لما",
+          "startMs": 42280,
+          "endMs": 43040
+        }
+      ]
+    },
+    {
+      "startMs": 43040,
+      "endMs": 44580,
+      "words": [
+        {
+          "text": "تبني",
+          "startMs": 43040,
+          "endMs": 43360
+        },
+        {
+          "text": "كستم",
+          "startMs": 43360,
+          "endMs": 43820
+        },
+        {
+          "text": "فيوز",
+          "startMs": 43820,
+          "endMs": 44320
+        },
+        {
+          "text": "أو",
+          "startMs": 44320,
+          "endMs": 44580
+        }
+      ]
+    },
+    {
+      "startMs": 44580,
+      "endMs": 46260,
+      "words": [
+        {
+          "text": "جهات",
+          "startMs": 44580,
+          "endMs": 45020
+        },
+        {
+          "text": "نقاط",
+          "startMs": 45020,
+          "endMs": 45380
+        },
+        {
+          "text": "البيع",
+          "startMs": 45380,
+          "endMs": 45820
+        },
+        {
+          "text": "للنصخ",
+          "startMs": 45820,
+          "endMs": 46260
+        }
+      ]
+    },
+    {
+      "startMs": 46260,
+      "endMs": 48440,
+      "words": [
+        {
+          "text": "الجديدة",
+          "startMs": 46260,
+          "endMs": 46800
+        },
+        {
+          "text": "لا",
+          "startMs": 46800,
+          "endMs": 47360
+        },
+        {
+          "text": "تكثر",
+          "startMs": 47360,
+          "endMs": 47740
+        },
+        {
+          "text": "مكونات",
+          "startMs": 47740,
+          "endMs": 48440
+        }
+      ]
+    },
+    {
+      "startMs": 48440,
+      "endMs": 50140,
+      "words": [
+        {
+          "text": "على",
+          "startMs": 48440,
+          "endMs": 48500
+        },
+        {
+          "text": "الفاضي",
+          "startMs": 48500,
+          "endMs": 49140
+        },
+        {
+          "text": "ولا",
+          "startMs": 49140,
+          "endMs": 49500
+        },
+        {
+          "text": "تعتمد",
+          "startMs": 49500,
+          "endMs": 50140
+        }
+      ]
+    },
+    {
+      "startMs": 50140,
+      "endMs": 51880,
+      "words": [
+        {
+          "text": "على",
+          "startMs": 50140,
+          "endMs": 50300
+        },
+        {
+          "text": "دي",
+          "startMs": 50300,
+          "endMs": 50580
+        },
+        {
+          "text": "بروبس",
+          "startMs": 50580,
+          "endMs": 51140
+        },
+        {
+          "text": "استخدم",
+          "startMs": 51140,
+          "endMs": 51880
+        }
+      ]
+    },
+    {
+      "startMs": 51880,
+      "endMs": 54500,
+      "words": [
+        {
+          "text": "رئيكتف",
+          "startMs": 51880,
+          "endMs": 52500
+        },
+        {
+          "text": "برمطفز",
+          "startMs": 52500,
+          "endMs": 53060
+        },
+        {
+          "text": "طواري",
+          "startMs": 53060,
+          "endMs": 53840
+        },
+        {
+          "text": "وستمتع",
+          "startMs": 53840,
+          "endMs": 54500
+        }
+      ]
+    },
+    {
+      "startMs": 54500,
+      "endMs": 56060,
+      "words": [
+        {
+          "text": "أداء",
+          "startMs": 54500,
+          "endMs": 54960
+        },
+        {
+          "text": "بدون",
+          "startMs": 54960,
+          "endMs": 55440
+        },
+        {
+          "text": "أي",
+          "startMs": 55440,
+          "endMs": 55700
+        },
+        {
+          "text": "حمل",
+          "startMs": 55700,
+          "endMs": 56060
+        }
+      ]
+    },
+    {
+      "startMs": 56060,
+      "endMs": 57880,
+      "words": [
+        {
+          "text": "على",
+          "startMs": 56060,
+          "endMs": 56240
+        },
+        {
+          "text": "الفرشول",
+          "startMs": 56240,
+          "endMs": 56760
+        },
+        {
+          "text": "دون",
+          "startMs": 56760,
+          "endMs": 57020
+        },
+        {
+          "text": "وبطارية",
+          "startMs": 57020,
+          "endMs": 57880
+        }
+      ]
+    },
+    {
+      "startMs": 57880,
+      "endMs": 60260,
+      "words": [
+        {
+          "text": "جهازك",
+          "startMs": 57880,
+          "endMs": 58580
+        },
+        {
+          "text": "ببضل",
+          "startMs": 58580,
+          "endMs": 59160
+        },
+        {
+          "text": "باردة",
+          "startMs": 59160,
+          "endMs": 59640
+        },
+        {
+          "text": "مهما",
+          "startMs": 59640,
+          "endMs": 60260
+        }
+      ]
+    },
+    {
+      "startMs": 60260,
+      "endMs": 62400,
+      "words": [
+        {
+          "text": "كبرة",
+          "startMs": 60260,
+          "endMs": 60600
+        },
+        {
+          "text": "البيانات",
+          "startMs": 60600,
+          "endMs": 61360
+        },
+        {
+          "text": "المستقبل",
+          "startMs": 61360,
+          "endMs": 62200
+        },
+        {
+          "text": "في",
+          "startMs": 62200,
+          "endMs": 62400
+        }
+      ]
+    },
+    {
+      "startMs": 62400,
+      "endMs": 64040,
+      "words": [
+        {
+          "text": "عودو",
+          "startMs": 62400,
+          "endMs": 62700
+        },
+        {
+          "text": "تسعة",
+          "startMs": 62700,
+          "endMs": 63040
+        },
+        {
+          "text": "عشر",
+          "startMs": 63040,
+          "endMs": 63360
+        },
+        {
+          "text": "وعشرين",
+          "startMs": 63360,
+          "endMs": 64040
+        }
+      ]
+    },
+    {
+      "startMs": 64040,
+      "endMs": 66120,
+      "words": [
+        {
+          "text": "مبني",
+          "startMs": 64040,
+          "endMs": 64740
+        },
+        {
+          "text": "على",
+          "startMs": 64740,
+          "endMs": 64940
+        },
+        {
+          "text": "السرعة",
+          "startMs": 64940,
+          "endMs": 65500
+        },
+        {
+          "text": "والأداء",
+          "startMs": 65500,
+          "endMs": 66120
+        }
+      ]
+    },
+    {
+      "startMs": 66120,
+      "endMs": 68120,
+      "words": [
+        {
+          "text": "العادي",
+          "startMs": 66120,
+          "endMs": 66660
+        },
+        {
+          "text": "احفظ",
+          "startMs": 66660,
+          "endMs": 67560
+        },
+        {
+          "text": "هذا",
+          "startMs": 67560,
+          "endMs": 67760
+        },
+        {
+          "text": "الريل",
+          "startMs": 67760,
+          "endMs": 68120
+        }
+      ]
+    },
+    {
+      "startMs": 68120,
+      "endMs": 70340,
+      "words": [
+        {
+          "text": "عندك",
+          "startMs": 68120,
+          "endMs": 68560
+        },
+        {
+          "text": "كمرجع",
+          "startMs": 68560,
+          "endMs": 69180
+        },
+        {
+          "text": "وارسل",
+          "startMs": 69180,
+          "endMs": 69800
+        },
+        {
+          "text": "لزميلة",
+          "startMs": 69800,
+          "endMs": 70340
+        }
+      ]
+    },
+    {
+      "startMs": 70340,
+      "endMs": 72040,
+      "words": [
+        {
+          "text": "مطور",
+          "startMs": 70340,
+          "endMs": 70740
+        },
+        {
+          "text": "عودو",
+          "startMs": 70740,
+          "endMs": 71260
+        },
+        {
+          "text": "اللي",
+          "startMs": 71260,
+          "endMs": 71680
+        },
+        {
+          "text": "عادة",
+          "startMs": 71680,
+          "endMs": 72040
+        }
+      ]
+    },
+    {
+      "startMs": 72040,
+      "endMs": 73560,
+      "words": [
+        {
+          "text": "يعاني",
+          "startMs": 72040,
+          "endMs": 72480
+        },
+        {
+          "text": "من",
+          "startMs": 72480,
+          "endMs": 72580
+        },
+        {
+          "text": "بطلوا",
+          "startMs": 72580,
+          "endMs": 73040
+        },
+        {
+          "text": "جهات",
+          "startMs": 73040,
+          "endMs": 73560
+        }
+      ]
+    }
+  ]
+}
